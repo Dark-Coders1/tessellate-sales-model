@@ -101,9 +101,15 @@ create table stg.finance_control_totals as
 select unit, fiscal_month, net_sales_local::decimal(18,2) as net_sales_local, currency
 from raw.finance_control_totals;
 
+-- Finance FX file plus the seed for the missing May 2026 (A3, status 'estimated').
+-- Jun-Sep 2026 are all 1.2100 in the file: kept, but marked 'unconfirmed' (A4).
 create table stg.fx_rates_monthly as
-select rate_month, from_currency, to_currency, avg_rate::decimal(10,4) as avg_rate
-from raw.fx_rates_monthly;
+select rate_month, from_currency, to_currency, avg_rate::decimal(10,4) as avg_rate,
+       case when rate_month between '2026-06' and '2026-09' then 'unconfirmed' else 'final' end as status
+from raw.fx_rates_monthly
+union all
+select rate_month, from_currency, to_currency, avg_rate::decimal(10,4), status
+from read_csv('model/seeds/fx_overrides.csv', all_varchar = true, header = true);
 
 create table stg.product_family_map as
 select unit, source_code, group_family from raw.product_family_map;

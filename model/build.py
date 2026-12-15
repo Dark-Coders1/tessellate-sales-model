@@ -2,7 +2,7 @@
 # requires-python = ">=3.10"
 # dependencies = ["duckdb"]
 # ///
-"""One command: rebuild build/tessellate.duckdb from data/, then run the tests."""
+"""One command: rebuild build/tessellate.duckdb from data/, then run the tests and print answers.sql."""
 import os
 import sys
 from pathlib import Path
@@ -34,6 +34,12 @@ for f in sorted((SQL / "tests").glob("*.sql")):
             print("  " + " | ".join(map(str, r)))
     else:
         print(f"pass {f.stem}")
+
+if not failed:
+    for stmt in (SQL / "answers.sql").read_text().split(";"):
+        if stmt.strip():
+            print("\n" + [l for l in stmt.splitlines() if l.startswith("--")][-1])
+            con.sql(stmt).show(max_width=200)
 
 con.close()
 sys.exit(1 if failed else 0)
