@@ -1,21 +1,22 @@
 import type { MonthlySalesRow } from './contract';
 
-/** Total revenue across the rows. */
+/** Total revenue across the rows, USD. */
 export function totalRevenue(rows: MonthlySalesRow[]): number {
-  return rows.reduce((sum, row) => sum + row.revenue, 0);
+  return rows.reduce((sum, row) => sum + row.revenue_usd, 0);
 }
 
-/** Gross margin % across the rows. */
+/** Gross margin % across the rows: sum first, then divide (weighted). Costed lines only. */
 export function marginPct(rows: MonthlySalesRow[]): number {
-  if (rows.length === 0) return 0;
-  return rows.reduce((sum, row) => sum + row.margin_pct, 0) / rows.length;
+  const costed = rows.reduce((sum, row) => sum + row.costed_revenue_usd, 0);
+  const cost = rows.reduce((sum, row) => sum + row.cost_usd, 0);
+  return costed === 0 ? 0 : (costed - cost) / costed;
 }
 
 /** Revenue per month, oldest first, for the trend chart. */
 export function revenueByMonth(rows: MonthlySalesRow[]): { month: string; revenue: number }[] {
   const byMonth = new Map<string, number>();
   for (const row of rows) {
-    byMonth.set(row.month, (byMonth.get(row.month) ?? 0) + row.revenue);
+    byMonth.set(row.month, (byMonth.get(row.month) ?? 0) + row.revenue_usd);
   }
   return [...byMonth.entries()]
     .sort(([a], [b]) => a.localeCompare(b))

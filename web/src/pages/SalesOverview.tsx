@@ -7,12 +7,26 @@ import { marginPct, revenueByMonth, totalRevenue } from '../lib/metrics';
 
 export function SalesOverview() {
   const [rows, setRows] = useState<MonthlySalesRow[]>([]);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     fetch('/data/sales_monthly.json')
-      .then((response) => response.json())
-      .then((file: SalesMonthlyFile) => setRows(file.rows));
+      .then((response) => {
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        return response.json();
+      })
+      .then((file: SalesMonthlyFile) => setRows(file.rows))
+      .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
   }, []);
+
+  if (error) {
+    return (
+      <div className="page">
+        <h1>Group sales</h1>
+        <p role="alert">Could not load sales data ({error}).</p>
+      </div>
+    );
+  }
 
   return (
     <div className="page">
