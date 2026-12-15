@@ -5,14 +5,14 @@ import type { SalesMonthlyFile } from '../lib/contract';
 import { formatDateTime, formatPct, formatUsd } from '../lib/format';
 import { filterByUnit, marginPct, revenueByMonth, totalRevenue, type UnitChoice } from '../lib/metrics';
 
-const UNITS: { value: UnitChoice; label: string }[] = [
+const UNIT_OPTIONS: { value: UnitChoice; label: string }[] = [
   { value: 'GROUP', label: 'Group' },
   { value: 'RIDGEBACK', label: 'Ridgeback' },
   { value: 'WEXCOMBE', label: 'Wexcombe' },
 ];
 
 export function SalesOverview() {
-  const [file, setFile] = useState<SalesMonthlyFile | null>(null);
+  const [salesData, setSalesData] = useState<SalesMonthlyFile | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [unit, setUnit] = useState<UnitChoice>('GROUP');
 
@@ -26,9 +26,9 @@ export function SalesOverview() {
         if (!data || !Array.isArray(data.rows) || typeof data.data_loaded_at !== 'string') {
           throw new Error('the data file is not in the expected format');
         }
-        setFile(data);
+        setSalesData(data);
       })
-      .catch((e: unknown) => setError(e instanceof Error ? e.message : String(e)));
+      .catch((err: unknown) => setError(err instanceof Error ? err.message : String(err)));
   }, []);
 
   if (error) {
@@ -40,7 +40,7 @@ export function SalesOverview() {
     );
   }
 
-  if (!file) {
+  if (!salesData) {
     return (
       <div className="page">
         <h1>Group sales</h1>
@@ -49,7 +49,7 @@ export function SalesOverview() {
     );
   }
 
-  if (file.rows.length === 0) {
+  if (salesData.rows.length === 0) {
     return (
       <div className="page">
         <h1>Group sales</h1>
@@ -58,31 +58,31 @@ export function SalesOverview() {
     );
   }
 
-  const rows = filterByUnit(file.rows, unit);
-  const points = revenueByMonth(rows);
-  const label = UNITS.find((u) => u.value === unit)!.label;
+  const rows = filterByUnit(salesData.rows, unit);
+  const monthlyRevenue = revenueByMonth(rows);
+  const unitLabel = UNIT_OPTIONS.find((option) => option.value === unit)!.label;
 
   return (
     <div className="page">
-      <h1>{label} sales</h1>
+      <h1>{unitLabel} sales</h1>
       <div className="page-meta">
         <label>
           Company{' '}
-          <select value={unit} onChange={(e) => setUnit(e.target.value as UnitChoice)}>
-            {UNITS.map((u) => (
-              <option key={u.value} value={u.value}>
-                {u.label}
+          <select value={unit} onChange={(event) => setUnit(event.target.value as UnitChoice)}>
+            {UNIT_OPTIONS.map((option) => (
+              <option key={option.value} value={option.value}>
+                {option.label}
               </option>
             ))}
           </select>
         </label>
         <span>
-          Period: {points[0]?.month} to {points[points.length - 1]?.month}
+          Period: {monthlyRevenue[0]?.month} to {monthlyRevenue[monthlyRevenue.length - 1]?.month}
         </span>
-        <span>Data loaded: {formatDateTime(file.data_loaded_at)}</span>
+        <span>Data loaded: {formatDateTime(salesData.data_loaded_at)}</span>
       </div>
       <div className="kpi-row">
-        <KpiTile label={`${label} revenue`} value={formatUsd(totalRevenue(rows))} />
+        <KpiTile label={`${unitLabel} revenue`} value={formatUsd(totalRevenue(rows))} />
         <KpiTile label="Gross margin" value={formatPct(marginPct(rows))} />
       </div>
       <p className="note">Gross margin leaves out Wexcombe non-stock (NS) lines, which have no cost.</p>
@@ -91,7 +91,7 @@ export function SalesOverview() {
           Wexcombe GBP rates from May 2026 are estimated or not yet confirmed by finance, so those USD figures may change.
         </p>
       )}
-      <TrendChart points={points} />
+      <TrendChart points={monthlyRevenue} />
     </div>
   );
 }

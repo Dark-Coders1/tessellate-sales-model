@@ -1,28 +1,28 @@
 -- No orphan keys from the facts to the dimensions, and the facts neither add nor lose rows
 -- (DESIGN.md section 7). One row per failing check.
 select 'fct_sales_line -> dim_customer' as problem, count(*) as rows
-from mart.fct_sales_line f
-where not exists (select 1 from mart.dim_customer c where c.unit = f.unit and c.customer_key = f.customer_key)
+from mart.fct_sales_line sale
+where not exists (select 1 from mart.dim_customer customer where customer.unit = sale.unit and customer.customer_key = sale.customer_key)
 having count(*) > 0
 union all
 select 'fct_sales_line -> dim_item', count(*)
-from mart.fct_sales_line f
-where not exists (select 1 from mart.dim_item i where i.unit = f.unit and i.item_key = f.item_key)
+from mart.fct_sales_line sale
+where not exists (select 1 from mart.dim_item item where item.unit = sale.unit and item.item_key = sale.item_key)
 having count(*) > 0
 union all
 select 'fct_sales_line -> dim_date', count(*)
-from mart.fct_sales_line f
-where not exists (select 1 from mart.dim_date d where d.date = f.document_date)
+from mart.fct_sales_line sale
+where not exists (select 1 from mart.dim_date calendar where calendar.date = sale.document_date)
 having count(*) > 0
 union all
 select 'fct_document_freight -> dim_customer', count(*)
-from mart.fct_document_freight f
-where not exists (select 1 from mart.dim_customer c where c.unit = f.unit and c.customer_key = f.customer_key)
+from mart.fct_document_freight freight
+where not exists (select 1 from mart.dim_customer customer where customer.unit = freight.unit and customer.customer_key = freight.customer_key)
 having count(*) > 0
 union all
 select 'fct_document_freight -> dim_date', count(*)
-from mart.fct_document_freight f
-where not exists (select 1 from mart.dim_date d where d.date = f.document_date)
+from mart.fct_document_freight freight
+where not exists (select 1 from mart.dim_date calendar where calendar.date = freight.document_date)
 having count(*) > 0
 union all
 select 'fct_sales_line rows <> live stg lines', (select count(*) from mart.fct_sales_line) - (select count(*) from stg.lines)

@@ -24,37 +24,37 @@ group by rollup (unit)
 order by unit;
 
 -- Q2 Top five group customers Jan-Sep 2026
-select c.group_customer_name,
-       string_agg(distinct f.unit, ' + ' order by f.unit) as units,
-       round(sum(f.net_usd), 2) as net_revenue_usd,
-       round(100 * (sum(f.net_usd) filter (f.has_cost) - sum(f.cost_usd))
-                 / sum(f.net_usd) filter (f.has_cost), 2) as gross_margin_pct
-from mart.fct_sales_line f
-join mart.dim_customer c using (unit, customer_key)
-where f.month between '2026-01' and '2026-09' and not f.is_intercompany
-group by c.group_customer_id, c.group_customer_name
+select customer.group_customer_name,
+       string_agg(distinct sale.unit, ' + ' order by sale.unit) as units,
+       round(sum(sale.net_usd), 2) as net_revenue_usd,
+       round(100 * (sum(sale.net_usd) filter (sale.has_cost) - sum(sale.cost_usd))
+                 / sum(sale.net_usd) filter (sale.has_cost), 2) as gross_margin_pct
+from mart.fct_sales_line sale
+join mart.dim_customer customer using (unit, customer_key)
+where sale.month between '2026-01' and '2026-09' and not sale.is_intercompany
+group by customer.group_customer_id, customer.group_customer_name
 order by net_revenue_usd desc
 limit 5;
 
 -- Q3 Gross margin % by product family, Jan-Sep 2026 vs Jan-Sep 2025
-with m as (
-    select i.group_family,
-           left(f.month, 4) as year,
-           sum(f.net_usd) filter (f.has_cost) as costed_revenue_usd,
-           sum(f.cost_usd) as cost_usd,
-           sum(f.net_usd) filter (not f.has_cost) as ns_revenue_usd
-    from mart.fct_sales_line f
-    join mart.dim_item i using (unit, item_key)
-    where not f.is_intercompany and right(f.month, 2) between '01' and '09'
+with family_year as (
+    select item.group_family,
+           left(sale.month, 4) as year,
+           sum(sale.net_usd) filter (sale.has_cost) as costed_revenue_usd,
+           sum(sale.cost_usd) as cost_usd,
+           sum(sale.net_usd) filter (not sale.has_cost) as ns_revenue_usd
+    from mart.fct_sales_line sale
+    join mart.dim_item item using (unit, item_key)
+    where not sale.is_intercompany and right(sale.month, 2) between '01' and '09'
     group by all
 )
 select group_family,
-       round(100 * (a.costed_revenue_usd - a.cost_usd) / a.costed_revenue_usd, 2) as margin_pct_2025,
-       round(100 * (b.costed_revenue_usd - b.cost_usd) / b.costed_revenue_usd, 2) as margin_pct_2026,
-       round(100 * ((b.costed_revenue_usd - b.cost_usd) / b.costed_revenue_usd
-                  - (a.costed_revenue_usd - a.cost_usd) / a.costed_revenue_usd), 2) as change_pp,
-       round(a.ns_revenue_usd, 2) as ns_revenue_usd_2025,
-       round(b.ns_revenue_usd, 2) as ns_revenue_usd_2026
-from m a join m b using (group_family)
-where a.year = '2025' and b.year = '2026'
+       round(100 * (y2025.costed_revenue_usd - y2025.cost_usd) / y2025.costed_revenue_usd, 2) as margin_pct_2025,
+       round(100 * (y2026.costed_revenue_usd - y2026.cost_usd) / y2026.costed_revenue_usd, 2) as margin_pct_2026,
+       round(100 * ((y2026.costed_revenue_usd - y2026.cost_usd) / y2026.costed_revenue_usd
+                  - (y2025.costed_revenue_usd - y2025.cost_usd) / y2025.costed_revenue_usd), 2) as change_pp,
+       round(y2025.ns_revenue_usd, 2) as ns_revenue_usd_2025,
+       round(y2026.ns_revenue_usd, 2) as ns_revenue_usd_2026
+from family_year y2025 join family_year y2026 using (group_family)
+where y2025.year = '2025' and y2026.year = '2026'
 order by change_pp;

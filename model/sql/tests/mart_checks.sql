@@ -1,11 +1,12 @@
 -- Mart checks not covered by the other test files. Each branch returns a row only when a check fails.
 select 'local revenue per unit-month differs from stg: ' || unit || ' ' || month as problem
 from (
-    select l.unit, strftime(d.document_date, '%Y-%m') as month, sum(l.net_local) as v
-    from stg.lines l join stg.documents d using (unit, document_no) group by all
-) s
-full join (select unit, month, sum(net_local) as v from mart.fct_sales_line group by all) m using (unit, month)
-where s.v is distinct from m.v
+    select sales_line.unit, strftime(doc.document_date, '%Y-%m') as month, sum(sales_line.net_local) as net_local
+    from stg.lines sales_line join stg.documents doc using (unit, document_no) group by all
+) stg_totals
+full join (select unit, month, sum(net_local) as net_local from mart.fct_sales_line group by all) mart_totals
+  using (unit, month)
+where stg_totals.net_local is distinct from mart_totals.net_local
 union all
 select 'Ridgeback net_usd <> net_local: ' || document_no
 from mart.fct_sales_line where unit = 'RIDGEBACK' and net_usd <> net_local

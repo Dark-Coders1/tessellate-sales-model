@@ -49,17 +49,17 @@ where _fivetran_deleted <> 'true';
 create table stg.lines as
 select
     'RIDGEBACK'                                           as unit,
-    d.invoice_no                                          as document_no,
-    d.line_seq::integer                                   as line_no,
-    d.item_code                                           as item_key,
-    s.sign * d.qty_shipped::integer                       as qty,
-    d.unit_price::decimal(18,2)                           as unit_price,
-    s.sign * d.extension_amt::decimal(18,2)               as net_local,
-    (s.sign * d.qty_shipped::integer * d.unit_cost::decimal(18,2))::decimal(18,2) as cost_local
-from rb_detail d
-join (select invoice_no, case invoice_type when 'CM' then -1 else 1 end as sign from rb_header) s
+    detail.invoice_no                                     as document_no,
+    detail.line_seq::integer                              as line_no,
+    detail.item_code                                      as item_key,
+    doc_sign.sign * detail.qty_shipped::integer           as qty,
+    detail.unit_price::decimal(18,2)                      as unit_price,
+    doc_sign.sign * detail.extension_amt::decimal(18,2)   as net_local,
+    (doc_sign.sign * detail.qty_shipped::integer * detail.unit_cost::decimal(18,2))::decimal(18,2) as cost_local
+from rb_detail detail
+join (select invoice_no, case invoice_type when 'CM' then -1 else 1 end as sign from rb_header) doc_sign
   using (invoice_no)
-where d.line_type <> 'C'
+where detail.line_type <> 'C'
 union all
 select
     'WEXCOMBE',

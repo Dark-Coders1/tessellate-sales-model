@@ -22,11 +22,11 @@ export function TrendChart({ points }: TrendChartProps) {
       <div className="chart-area">
         <Line
           data={{
-            labels: points.map((p) => p.month),
+            labels: points.map((point) => point.month),
             datasets: [
               {
                 label: 'Revenue',
-                data: points.map((p) => p.revenue),
+                data: points.map((point) => point.revenue),
                 borderColor: '#1f6f8b',
                 backgroundColor: '#1f6f8b',
                 tension: 0.25,
