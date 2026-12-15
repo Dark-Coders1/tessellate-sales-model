@@ -41,8 +41,9 @@ freight (C8): the data, the finance match or the brief already answers them.
 - **Why the group figures differ from finance's totals, on purpose:** finance's totals include intercompany
   sales and are in each company's own currency. Our group figures remove intercompany sales and convert
   Wexcombe to USD. So the two will never be equal, and that is expected.
-- Other tests: keys are unique, every Wexcombe row has a rate, `NS` lines (and only they) have no cost,
-  no orphan keys, and the fact table has one row per live line.
+- Other tests (`model/sql/tests/`, each run by the build): `unique_keys` (stg and mart keys), `fx_rate_present`
+  (every Wexcombe row has a rate and USD value), `cost_rules` (`NS` lines, and only they, have no cost),
+  `no_orphans_row_counts` (facts join to every dimension, one fact row per live line and document), `mart_checks`.
 - The answers were checked against figures worked out independently in the data analysis: Q3 2026 revenue
   USD 5,314,312.20, Q3 freight USD 22,665.59, Corvane 2026 to date USD 848,498.09.
 
