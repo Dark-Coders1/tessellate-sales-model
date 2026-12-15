@@ -1,0 +1,61 @@
+item_code,item_desc,product_line,std_cost,list_price
+CRU-1000,"Crucible, ceramic, 5 ml",CRU,62.99,130.10
+CRU-1001,"Crucible, nickel, 5 g",CRU,115.97,234.27
+CRU-1002,"Crucible, graphite, 5 ml",CRU,75.31,158.41
+CRU-1003,"Crucible lid, 5 g",CRU,99.92,236.92
+CRU-1004,"Crucible, ceramic, 5 ml",CRU,60.31,130.06
+CRU-1005,"Crucible, nickel, 5 g",CRU,23.91,56.61
+CRU-1006,"Crucible, graphite, 5 ml",CRU,75.52,159.05
+CRU-1007,"Crucible lid, 5 g",CRU,109.32,233.80
+CRU-1008,"Crucible, ceramic, 5 ml",CRU,87.56,199.41
+CRU-1009,"Crucible, nickel, 5 g",CRU,18.55,43.41
+CRU-1010,"Crucible, graphite, 5 ml",CRU,63.50,141.50
+CRU-1011,"Crucible lid, 5 g",CRU,89.40,202.51
+CAP-1012,"Tin capsule, 5 ml",CAP,59.72,171.40
+CAP-1013,"Silver capsule, 5 g",CAP,13.63,34.28
+CAP-1014,"Tin foil disc, 5 ml",CAP,38.75,104.73
+CAP-1015,"Aluminium boat, 5 g",CAP,15.28,47.46
+CAP-1016,"Tin capsule, 5 ml",CAP,12.86,33.34
+CAP-1017,"Silver capsule, 5 g",CAP,17.57,51.63
+CAP-1018,"Tin foil disc, 5 ml",CAP,35.65,104.64
+CAP-1019,"Aluminium boat, 5 g",CAP,54.42,140.59
+CAP-1020,"Tin capsule, 5 ml",CAP,24.32,69.32
+CAP-1021,"Silver capsule, 5 g",CAP,63.54,166.65
+CAP-1022,"Tin foil disc, 5 ml",CAP,25.25,63.68
+CAP-1023,"Aluminium boat, 5 g",CAP,45.03,103.25
+STD-1024,"Soil standard, 5 ml",STD,37.43,138.76
+STD-1025,"Coal standard, 5 g",STD,126.38,416.32
+STD-1026,"Steel standard, 5 ml",STD,92.98,338.23
+STD-1027,"Acetanilide standard, 5 g",STD,98.24,327.01
+STD-1028,"Soil standard, 5 ml",STD,59.03,184.98
+STD-1029,"Coal standard, 5 g",STD,33.15,130.32
+STD-1030,"Steel standard, 5 ml",STD,71.21,213.38
+STD-1031,"Acetanilide standard, 5 g",STD,98.30,342.99
+STD-1032,"Soil standard, 5 ml",STD,24.63,87.92
+STD-1033,"Coal standard, 5 g",STD,55.80,189.03
+STD-1034,"Steel standard, 5 ml",STD,70.13,251.22
+STD-1035,"Acetanilide standard, 5 g",STD,36.08,147.39
+RGT-1036,"Copper oxide wire, 5 ml",RGT,71.20,128.82
+RGT-1037,"Tungstic oxide, 5 g",RGT,65.04,123.99
+RGT-1038,"Magnesium perchlorate, 5 ml",RGT,98.77,177.78
+RGT-1039,"Sodium hydroxide on silica, 5 g",RGT,110.71,183.87
+RGT-1040,"Copper oxide wire, 5 ml",RGT,143.51,234.36
+RGT-1041,"Tungstic oxide, 5 g",RGT,68.85,126.54
+RGT-1042,"Magnesium perchlorate, 5 ml",RGT,98.45,169.44
+RGT-1043,"Sodium hydroxide on silica, 5 g",RGT,78.43,124.94
+RGT-1044,"Copper oxide wire, 5 ml",RGT,107.10,184.56
+RGT-1045,"Tungstic oxide, 5 g",RGT,33.62,52.96
+RGT-1046,"Magnesium perchlorate, 5 ml",RGT,96.76,174.24
+RGT-1047,"Sodium hydroxide on silica, 5 g",RGT,109.45,204.68
+SPR-1048,"Combustion tube, 5 ml",SPR,159.34,265.46
+SPR-1049,"O-ring kit, 5 g",SPR,592.20,867.95
+SPR-1050,"Furnace element, 5 ml",SPR,144.87,218.72
+SPR-1051,"Quartz wool pack, 5 g",SPR,265.60,390.28
+SPR-1052,"Combustion tube, 5 ml",SPR,129.44,205.06
+SPR-1053,"O-ring kit, 5 g",SPR,523.88,828.29
+SPR-1054,"Furnace element, 5 ml",SPR,247.28,360.60
+SPR-1055,"Quartz wool pack, 5 g",SPR,43.40,70.06
+SPR-1056,"Combustion tube, 5 ml",SPR,476.99,758.43
+SPR-1057,"O-ring kit, 5 g",SPR,80.23,118.44
+SPR-1058,"Furnace element, 5 ml",SPR,384.84,653.88
+SPR-1059,"Quartz wool pack, 5 g",SPR,27.37,43.85

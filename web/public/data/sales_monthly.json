@@ -1,0 +1,11 @@
+{
+  "generated_at": "2026-01-01T00:00:00Z",
+  "rows": [
+    { "month": "2025-10", "unit": "RIDGEBACK", "currency": "USD", "revenue": 120000, "margin_pct": 0.41 },
+    { "month": "2025-10", "unit": "WEXCOMBE", "currency": "GBP", "revenue": 60000, "margin_pct": 0.52 },
+    { "month": "2025-11", "unit": "RIDGEBACK", "currency": "USD", "revenue": 135000, "margin_pct": 0.43 },
+    { "month": "2025-11", "unit": "WEXCOMBE", "currency": "GBP", "revenue": 20000, "margin_pct": 0.58 },
+    { "month": "2025-12", "unit": "RIDGEBACK", "currency": "USD", "revenue": 98000, "margin_pct": 0.39 },
+    { "month": "2025-12", "unit": "WEXCOMBE", "currency": "GBP", "revenue": 71000, "margin_pct": 0.5 }
+  ]
+}

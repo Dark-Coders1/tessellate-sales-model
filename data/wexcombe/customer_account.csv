@@ -1,0 +1,86 @@
+account_ref,account_name,analysis_code_1,country_code,vat_number,_fivetran_synced,_fivetran_deleted
+HARL001,Harlow Food Testing Ltd,OEM,GB,GB926067766,2024-11-18T05:30:00Z,false
+ZENN002,Zennor Petrochem Testing plc,Dealer,DE,DE268261143,2024-11-18T05:30:00Z,false
+ULVE003,Ulverdale Food Testing Limited,End User,GB,GB826454937,2024-11-18T05:30:00Z,false
+HIGH004,Highmoor Agri-Science,,DE,DE756558116,2024-11-18T05:30:00Z,false
+LARK005,Larkfield Research Institute plc,,GB,GB653848273,2024-11-18T05:30:00Z,false
+YARR006,Yarrow Materials Institute plc,End User,GB,GB502218925,2024-11-18T05:30:00Z,false
+JUNI007,Juniper University Limited,Dealer,IE,IE460964455,2024-11-18T05:30:00Z,false
+JUNI008,Juniper Diagnostics Limited,OEM,GB,GB150571308,2024-11-18T05:30:00Z,false
+NETT009,Nettleby Biosciences Limited,Dealer,GB,GB524780399,2024-11-18T05:30:00Z,false
+TOLL010,Tolland University Dept of Chemistry,End User,GB,GB288461907,2024-11-18T05:30:00Z,false
+DUNM011,Dunmere Food Testing Limited,Dealer,FR,FR110829739,2024-11-18T05:30:00Z,false
+KEST012,Kestrel Food Testing Ltd,End User,GB,GB397786802,2024-11-18T05:30:00Z,false
+VANT013,Vantry Research Institute plc,Dealer,GB,GB981514170,2024-11-18T05:30:00Z,false
+CARR014,Carrow Soil & Water Labs Limited,End User,GB,GB527745661,2024-11-18T05:30:00Z,false
+FOXH015,Foxhollow Biosciences,End User,DE,DE801860087,2024-11-18T05:30:00Z,false
+GARR016,Garrion Food Testing Ltd,Dealer,GB,,2024-11-18T05:30:00Z,false
+SELW017,Selwick Soil & Water Labs,End User,DE,DE276448281,2024-11-18T05:30:00Z,false
+EAST018,Eastlake Geoscience Ltd,End User,IE,IE182037176,2024-11-18T05:30:00Z,false
+JUNI019,Juniper Geoscience plc,OEM,GB,GB752607455,2024-11-18T05:30:00Z,false
+GREY020,Greystone Agri-Science,Dealer,DE,DE560061412,2024-11-18T05:30:00Z,false
+HOLL021,Hollin Biosciences Ltd,End User,GB,GB713180542,2024-11-18T05:30:00Z,false
+IVEL022,Ivel Research Institute Limited,End User,IE,IE563652727,2024-11-18T05:30:00Z,false
+RIDG023,Ridgeback Analytical Supply Inc,INTERCO,US,,2024-11-18T05:30:00Z,false
+HOLL024,Hollin Petrochem Testing plc,End User,DE,DE986091512,2024-11-18T05:30:00Z,false
+ULVE025,Ulverdale Research Institute,Dealer,GB,GB179338782,2024-11-18T05:30:00Z,false
+ALDB026,Aldbrook Environmental Labs Ltd,Dealer,GB,GB284544398,2024-11-18T05:30:00Z,false
+CORV027,Corvane Petrochemical Testing Ltd,End User,GB,GB417720938,2024-11-18T05:30:00Z,false
+EAST028,Eastlake Food Testing plc,OEM,GB,GB659998160,2024-11-18T05:30:00Z,false
+HALD029,Halden Geoscience Group plc,End User,GB,GB902315544,2024-11-18T05:30:00Z,false
+MOSS030,Mossgiel Geoscience Limited,,GB,GB432028094,2024-11-18T05:30:00Z,false
+LARK031,Larkfield Environmental Labs Ltd,OEM,GB,GB405513613,2024-11-18T05:30:00Z,false
+LIND032,Lindow Metallurgical Labs,End User,GB,GB247799115,2024-11-18T05:30:00Z,false
+MARL033,Marlowe Soil & Water Labs Ltd,,GB,GB631221991,2024-11-18T05:30:00Z,false
+BRIA034,Briarfield Food Testing Limited,End User,IE,IE923845097,2024-11-18T05:30:00Z,false
+MERI035,Meridale Agri-Science,End User,GB,GB655180273,2024-11-18T05:30:00Z,false
+ROOK036,Rookhope Food Testing Ltd,,GB,GB330974680,2024-11-18T05:30:00Z,false
+KEST037,Kestrel Mining Assay Limited,End User,IE,IE673946257,2024-11-18T05:30:00Z,false
+ELST038,Elstow Biosciences plc,,GB,GB846132817,2024-11-18T05:30:00Z,false
+ZENN039,Zennor Analytical Services Limited,End User,GB,GB325416551,2024-11-18T05:30:00Z,false
+FENW040,Fenwick Metallurgical Labs Ltd,OEM,GB,GB988420816,2024-11-18T05:30:00Z,false
+HARL041,Harlow Materials Institute Limited,OEM,NL,NL524508082,2024-11-18T05:30:00Z,false
+PENH042,Penhallow Petrochem Testing plc,End User,GB,GB234330252,2024-11-18T05:30:00Z,false
+YARR043,Yarrow Agri-Science Ltd,End User,GB,,2024-11-18T05:30:00Z,false
+GREY044,Greystone Geoscience plc,,GB,GB593435982,2024-11-18T05:30:00Z,false
+BEXM045,Bexmoor Materials Institute Ltd,Dealer,GB,GB123502145,2024-11-18T05:30:00Z,false
+NORT046,Northmere Food Testing Ltd,Dealer,GB,,2024-11-18T05:30:00Z,false
+YARR047,Yarrow Analytical Services Ltd,End User,GB,GB207974095,2024-11-18T05:30:00Z,false
+CARR048,Carrow Agri-Science Ltd,,GB,,2024-11-18T05:30:00Z,false
+BEXM049,Bexmoor University,End User,GB,,2024-11-18T05:30:00Z,false
+SELW050,Selwick Environmental Labs Limited,End User,GB,,2024-11-18T05:30:00Z,false
+GARR051,Garrion Agri-Science plc,End User,GB,,2024-11-18T05:30:00Z,false
+GARR052,Garrion Analytical Services,End User,NL,,2024-11-18T05:30:00Z,false
+DRIF053,Driftwood Analytical Services Limited,OEM,GB,GB653594918,2024-11-18T05:30:00Z,false
+BRIA054,Briarfield Research Institute Ltd,End User,GB,GB928318111,2024-11-18T05:30:00Z,false
+NORT055,Northmere Metallurgical Labs Limited,Dealer,NL,NL911053397,2024-11-18T05:30:00Z,false
+TIDE056,Tideway Diagnostics,OEM,IE,,2024-11-18T05:30:00Z,false
+MOSS057,Mossgiel Isotope Lab plc,End User,DE,DE173042824,2024-11-18T05:30:00Z,false
+HARL058,Harlow Geoscience,,GB,GB337448861,2024-11-18T05:30:00Z,false
+FENW059,Fenwick Agri-Science Ltd,Dealer,GB,GB287605885,2024-11-18T05:30:00Z,false
+VANT060,Vantry Geoscience Ltd,End User,GB,GB341901909,2024-11-18T05:30:00Z,false
+ROOK061,Rookhope Petrochem Testing Limited,OEM,NL,NL123273519,2024-11-18T05:30:00Z,false
+WYND062,Wyndham Diagnostics,Dealer,GB,GB809422849,2024-11-18T05:30:00Z,false
+ASHC063,Ashcombe Metallurgical Labs plc,Dealer,FR,FR196061437,2024-11-18T05:30:00Z,false
+MARL064,Marlowe Environmental Labs Limited,Dealer,GB,GB497743960,2024-11-18T05:30:00Z,false
+MARL065,Marlowe Petrochem Testing,,GB,GB976163343,2024-11-18T05:30:00Z,false
+KEST066,Kestrel Isotope Lab Limited,End User,FR,FR855445821,2024-11-18T05:30:00Z,false
+FOXH067,Foxhollow Mining Assay Ltd,End User,GB,GB640182056,2024-11-18T05:30:00Z,false
+NETT068,Nettleby Isotope Lab Ltd,,GB,GB729955285,2024-11-18T05:30:00Z,false
+NORT069,Northmere Mining Assay,End User,GB,,2024-11-18T05:30:00Z,false
+ALDB070,Aldbrook Materials Institute plc,End User,GB,GB112534744,2024-11-18T05:30:00Z,false
+WYND071,Wyndham Food Testing Limited,End User,DE,DE198810697,2024-11-18T05:30:00Z,false
+ULVE072,Ulverdale University Ltd,End User,FR,FR547277592,2024-11-18T05:30:00Z,false
+ZENN073,Zennor Geoscience,End User,GB,GB408781708,2024-11-18T05:30:00Z,false
+GREY074,Greystone Food Testing Limited,End User,GB,GB722334435,2024-11-18T05:30:00Z,false
+WYND075,Wyndham Analytical Services plc,OEM,IE,IE756346176,2024-11-18T05:30:00Z,false
+DUNM076,Dunmere Diagnostics Limited,Dealer,FR,FR518735027,2024-11-18T05:30:00Z,false
+ALDB077,Aldbrook Isotope Lab,End User,GB,GB533657934,2024-11-18T05:30:00Z,false
+PINE078,Pinewell Mining Assay plc,End User,GB,GB280970760,2024-11-18T05:30:00Z,false
+BEXM079,Bexmoor Isotope Lab plc,End User,GB,GB823825269,2024-11-18T05:30:00Z,false
+PENH080,Penhallow Research Institute plc,End User,IE,,2024-11-18T05:30:00Z,false
+GARR081,Garrion Diagnostics Limited,OEM,GB,GB904051094,2024-11-18T05:30:00Z,false
+HIGH082,Highmoor Diagnostics Ltd,End User,GB,GB482621193,2024-11-18T05:30:00Z,false
+DUNM083,Dunmere Soil & Water Labs Limited,End User,IE,,2024-11-18T05:30:00Z,false
+GREY084,Greystone Analytical Services,Dealer,GB,,2024-11-18T05:30:00Z,false
+LIND085,Lindow Agri-Science,End User,GB,GB638136070,2024-11-18T05:30:00Z,false

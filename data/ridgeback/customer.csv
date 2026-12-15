@@ -1,0 +1,119 @@
+customer_no,customer_name,customer_type,country,tax_id,_fivetran_synced,_fivetran_deleted
+0001200,Coldwater Research Institute LLC,OEM,US,74-3872686,2024-11-18T05:30:00Z,false
+0001207,Ulverdale Soil & Water Labs Corp,EU,US,,2024-11-18T05:30:00Z,false
+0001214,Tideway Petrochem Testing Inc,OEM,US,44-6205999,2024-11-18T05:30:00Z,false
+0001221,Ivel Agri-Science,EU,US,,2024-11-18T05:30:00Z,false
+0001228,Rookhope Analytical Services Inc,OEM,US,,2024-11-18T05:30:00Z,false
+0001235,Northmere Isotope Lab LLC,EU,US,,2024-11-18T05:30:00Z,false
+0001242,Nettleby Food Testing Corp,DLR,US,47-7792712,2024-11-18T05:30:00Z,false
+0001249,Briarfield Petrochem Testing Inc,EU,US,50-6301941,2024-11-18T05:30:00Z,false
+0001256,Vantry Isotope Lab Corp,EU,US,,2024-11-18T05:30:00Z,false
+0001263,Rookhope Geoscience,DLR,US,35-8069577,2024-11-18T05:30:00Z,false
+0001270,Hollin Food Testing LLC,EU,CA,85-8710762,2024-11-18T05:30:00Z,false
+0001277,Briarfield Diagnostics Corp,OEM,CA,,2024-11-18T05:30:00Z,false
+0001284,Coldwater Geoscience LLC,DLR,US,36-6337775,2024-11-18T05:30:00Z,false
+0001291,Coldwater Mining Assay Inc,DLR,CA,,2024-11-18T05:30:00Z,false
+0001298,Wyndham University Inc,DLR,US,10-8711279,2024-11-18T05:30:00Z,false
+0001305,Yarrow Petrochem Testing Inc,EU,US,88-1232912,2024-11-18T05:30:00Z,false
+0001312,Wyndham Metallurgical Labs LLC,EU,US,25-8752928,2024-11-18T05:30:00Z,false
+0001319,Ivel Biosciences LLC,OEM,US,26-8851604,2024-11-18T05:30:00Z,false
+0001326,Kestrel University LLC,EU,US,82-8056464,2024-11-18T05:30:00Z,false
+0001333,Thornaby Biosciences Inc,EU,CA,69-4989378,2024-11-18T05:30:00Z,false
+0001340,Yarrow University LLC,DLR,US,,2024-11-18T05:30:00Z,false
+0001347,Aldbrook Geoscience Corp,OEM,US,32-5457800,2024-11-18T05:30:00Z,false
+0001354,Verdant Diagnostics Corp,EU,US,,2024-11-18T05:30:00Z,false
+0001361,Driftwood Agri-Science,EU,US,,2024-11-18T05:30:00Z,false
+0001368,Bexmoor Mining Assay,EU,US,27-9212784,2024-11-18T05:30:00Z,false
+0001375,Carrow Mining Assay Corp,EU,US,55-9535154,2024-11-18T05:30:00Z,false
+0001382,Hollin University Inc,EU,CA,12-5148949,2024-11-18T05:30:00Z,false
+0001389,Marlowe Agri-Science Inc,DLR,US,51-9391176,2024-11-18T05:30:00Z,false
+0001396,Highmoor Mining Assay LLC,OEM,US,98-5651274,2024-11-18T05:30:00Z,false
+0001403,Harlow Agri-Science Corp,EU,US,35-3754718,2024-11-18T05:30:00Z,false
+0001410,Coldwater Environmental Labs Inc,DLR,US,81-6443321,2024-11-18T05:30:00Z,false
+0001417,Harlow Metallurgical Labs,EU,US,73-8406567,2024-11-18T05:30:00Z,false
+0001424,Briarfield Metallurgical Labs Corp,EU,CA,70-1338449,2024-11-18T05:30:00Z,false
+0001431,Greystone Diagnostics,DLR,US,38-1812387,2024-11-18T05:30:00Z,false
+0001438,Larkfield Soil & Water Labs Corp,OEM,US,41-7115386,2024-11-18T05:30:00Z,false
+0001445,Greystone Soil & Water Labs Corp,DLR,US,63-3721342,2024-11-18T05:30:00Z,false
+0001452,Oakhurst Biosciences Inc,DLR,US,70-3523821,2024-11-18T05:30:00Z,false
+0001459,Rookhope Mining Assay LLC,OEM,US,56-2825220,2024-11-18T05:30:00Z,false
+0001466,Lindow Mining Assay Corp,OEM,US,71-3352320,2024-11-18T05:30:00Z,false
+0001473,Ivel Environmental Labs,DLR,US,27-7242619,2024-11-18T05:30:00Z,false
+0001480,Ivel Analytical Services Corp,OEM,US,12-8377934,2024-11-18T05:30:00Z,false
+0001487,Quillon Research Institute,EU,MX,15-7919512,2024-11-18T05:30:00Z,false
+0001494,Oakhurst Diagnostics Inc,OEM,US,42-3529075,2024-11-18T05:30:00Z,false
+0001501,Oakhurst Agri-Science,DLR,US,,2024-11-18T05:30:00Z,false
+0001508,Foxhollow Metallurgical Labs Inc,EU,CA,37-2114362,2024-11-18T05:30:00Z,false
+0001515,Penhallow Food Testing Corp,EU,US,65-5742954,2024-11-18T05:30:00Z,false
+0001522,Univ. of Tolland - Chemistry,EU,GB,,2024-11-18T05:30:00Z,false
+0001529,Oakhurst Petrochem Testing LLC,DLR,US,,2024-11-18T05:30:00Z,false
+0001536,Vantry Agri-Science Inc,EU,US,66-9953438,2024-11-18T05:30:00Z,false
+0001543,Aldbrook Petrochem Testing Inc,EU,US,46-8710250,2024-11-18T05:30:00Z,false
+0001550,Rookhope Research Institute Inc,DLR,CA,,2024-11-18T05:30:00Z,false
+0001557,Dunmere Environmental Labs Inc,OEM,US,,2024-11-18T05:30:00Z,false
+0001564,Ashcombe Isotope Lab Inc,OEM,CA,74-6215751,2024-11-18T05:30:00Z,false
+0001571,Tideway Isotope Lab Corp,OEM,US,72-6137737,2024-11-18T05:30:00Z,false
+0001578,Kestrel Environmental Labs,EU,US,,2024-11-18T05:30:00Z,false
+0001585,Eastlake University,EU,US,,2024-11-18T05:30:00Z,false
+0001592,Hollin Agri-Science LLC,EU,US,42-8263160,2024-11-18T05:30:00Z,false
+0001599,Aldbrook Analytical Services Corp,DLR,US,55-1278463,2024-11-18T05:30:00Z,false
+0001606,Larkfield Materials Institute Corp,EU,US,74-8724090,2024-11-18T05:30:00Z,false
+0001613,Nettleby Soil & Water Labs LLC,DLR,US,93-8296531,2024-11-18T05:30:00Z,false
+0001620,Fenwick Diagnostics Corp,EU,US,78-9207921,2024-11-18T05:30:00Z,false
+0001627,CORVANE PETROCHEM TESTING LIMITED,EU,GB,GB 417 7209 38,2024-11-18T05:30:00Z,false
+0001634,Selwick Petrochem Testing,EU,CA,,2024-11-18T05:30:00Z,false
+0001641,Briarfield Geoscience Corp,EU,US,,2024-11-18T05:30:00Z,false
+0001648,Briarfield Materials Institute,OEM,US,19-5418033,2024-11-18T05:30:00Z,false
+0001655,Driftwood Materials Institute,EU,US,51-2557549,2024-11-18T05:30:00Z,false
+0001662,Verdant Research Institute Corp,EU,US,29-6308927,2024-11-18T05:30:00Z,false
+0001669,Driftwood University Corp,EU,US,55-3986385,2024-11-18T05:30:00Z,false
+0001676,Yarrow Isotope Lab,EU,US,,2024-11-18T05:30:00Z,false
+0001683,Ashcombe Research Institute LLC,EU,US,82-7466883,2024-11-18T05:30:00Z,false
+0001690,Zennor Environmental Labs LLC,EU,US,57-1214801,2024-11-18T05:30:00Z,false
+0001697,Fenwick Geoscience LLC,EU,CA,53-5571597,2024-11-18T05:30:00Z,false
+0001704,Wexcombe Labware Ltd,IC,GB,GB731904426,2024-11-18T05:30:00Z,false
+0001711,Larkfield Metallurgical Labs Inc,EU,US,25-9288742,2024-11-18T05:30:00Z,false
+0001718,Highmoor Isotope Lab Corp,OEM,US,11-5663648,2024-11-18T05:30:00Z,false
+0001725,Greystone Mining Assay,DLR,CA,40-5541682,2024-11-18T05:30:00Z,false
+0001732,Marlowe Analytical Services Inc,EU,US,24-9059723,2024-11-18T05:30:00Z,false
+0001739,Penhallow Environmental Labs LLC,EU,MX,,2024-11-18T05:30:00Z,false
+0001746,Aldbrook Metallurgical Labs,EU,US,,2024-11-18T05:30:00Z,false
+0001753,Garrion Soil & Water Labs,OEM,US,22-1660399,2024-11-18T05:30:00Z,false
+0001760,Quillon Materials Institute Corp,OEM,MX,27-1122403,2024-11-18T05:30:00Z,false
+0001767,Zennor Mining Assay Corp,DLR,US,33-9758585,2024-11-18T05:30:00Z,false
+0001774,Pinewell Geoscience Inc,EU,US,55-6729972,2024-11-18T05:30:00Z,false
+0001781,Thornaby Environmental Labs LLC,DLR,US,,2024-11-18T05:30:00Z,false
+0001788,Quillon University,DLR,US,22-4688374,2024-11-18T05:30:00Z,false
+0001795,Hollin Research Institute Corp,DLR,US,,2024-11-18T05:30:00Z,false
+0001802,Verdant Materials Institute Inc,OEM,US,,2024-11-18T05:30:00Z,false
+0001809,Driftwood Petrochem Testing Corp,DLR,US,50-1476443,2024-11-18T05:30:00Z,false
+0001816,Wyndham Soil & Water Labs LLC,EU,US,48-7289917,2024-11-18T05:30:00Z,false
+0001823,Pinewell Diagnostics,EU,US,58-5142728,2024-11-18T05:30:00Z,false
+0001830,Northmere Environmental Labs LLC,EU,US,32-3608417,2024-11-18T05:30:00Z,false
+0001837,Thornaby Metallurgical Labs Corp,EU,US,21-1481832,2024-11-18T05:30:00Z,false
+0001844,Driftwood Geoscience LLC,EU,US,10-7067702,2024-11-18T05:30:00Z,false
+0001851,Oakhurst Research Institute Corp,EU,US,94-1282381,2024-11-18T05:30:00Z,false
+0001858,Halden Geoscience Grp,EU,GB,gb902315544,2024-11-18T05:30:00Z,false
+0001865,Thornaby Materials Institute,DLR,US,,2024-11-18T05:30:00Z,false
+0001872,Ulverdale Agri-Science Inc,EU,US,,2024-11-18T05:30:00Z,false
+0001879,Elstow University Corp,DLR,US,,2024-11-18T05:30:00Z,false
+0001886,MERIDALE AGRISCIENCE LTD,EU,GB,GB655180273,2024-11-18T05:30:00Z,false
+0001893,Selwick Diagnostics,DLR,US,71-7199714,2024-11-18T05:30:00Z,false
+0001900,Hollin Geoscience Corp,EU,US,49-3078446,2024-11-18T05:30:00Z,false
+0001907,Thornaby Research Institute,EU,US,,2024-11-18T05:30:00Z,false
+0001914,Highmoor Analytical Services Inc,EU,US,36-1566362,2024-11-18T05:30:00Z,false
+0001921,Ashcombe Food Testing Corp,EU,US,37-9834726,2024-11-18T05:30:00Z,false
+0001928,Larkfield Geoscience,EU,US,,2024-11-18T05:30:00Z,false
+0001935,Tideway Agri-Science Inc,OEM,US,66-8886090,2024-11-18T05:30:00Z,false
+0001942,Wyndham Isotope Lab Inc,EU,CA,47-1967586,2024-11-18T05:30:00Z,false
+0001949,Hollin Isotope Lab Corp,EU,US,,2024-11-18T05:30:00Z,false
+0001956,Mossgiel Environmental Labs,OEM,US,,2024-11-18T05:30:00Z,false
+0001963,Rookhope University Corp,EU,US,61-2024636,2024-11-18T05:30:00Z,false
+0001970,Tideway Biosciences,OEM,US,,2024-11-18T05:30:00Z,false
+0001977,Greystone Petrochem Testing LLC,EU,CA,63-4548442,2024-11-18T05:30:00Z,false
+0001984,Hollin Analytical Services,OEM,US,57-1756068,2024-11-18T05:30:00Z,false
+0001991,Penhallow Materials Institute,EU,US,,2024-11-18T05:30:00Z,false
+0001998,Pinewell Environmental Labs,DLR,US,61-9500930,2024-11-18T05:30:00Z,false
+0001809,DRIFTWOOD PETROCHEM TESTING CORP,DLR,US,50-1476443,2026-10-02T03:14:07Z,false
+0001599,ALDBROOK ANALYTICAL SERVICES CORP,DLR,US,55-1278463,2026-10-02T03:14:07Z,false
+0001347,ALDBROOK GEOSCIENCE CORP,OEM,US,32-5457800,2026-10-02T03:14:07Z,false

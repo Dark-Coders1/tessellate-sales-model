@@ -1,0 +1,62 @@
+stock_code,stock_name,product_group,stock_unit
+G2000,"Crucible, ceramic, 5 ml",Crucibles,EACH
+C2001,"Crucible, nickel, 5 g",Crucibles,EACH
+D2002,"Crucible, graphite, 5 ml",Crucibles,EACH
+A2003,"Crucible lid, 5 g",Crucibles,EACH
+G2004,"Crucible, ceramic, 5 ml",Crucibles,EACH
+D2005,"Crucible, nickel, 5 g",Crucibles,EACH
+D2006,"Crucible, graphite, 5 ml",Crucibles,EACH
+G2007,"Crucible lid, 5 g",Crucibles,EACH
+H2008,"Crucible, ceramic, 5 ml",Crucibles,EACH
+B2009,"Crucible, nickel, 5 g",Crucibles,EACH
+A2010,"Crucible, graphite, 5 ml",Crucibles,EACH
+A2011,"Crucible lid, 5 g",Crucibles,EACH
+J2012,"Tin capsule, 5 ml",Caps & Foils,EACH
+E2013,"Silver capsule, 5 g",Caps & Foils,EACH
+A2014,"Tin foil disc, 5 ml",Caps & Foils,EACH
+E2015,"Aluminium boat, 5 g",Caps & Foils,EACH
+B2016,"Tin capsule, 5 ml",Caps & Foils,EACH
+D2017,"Silver capsule, 5 g",Caps & Foils,EACH
+G2018,"Tin foil disc, 5 ml",Caps & Foils,EACH
+K2019,"Aluminium boat, 5 g",Caps & Foils,EACH
+K2020,"Tin capsule, 5 ml",Caps & Foils,EACH
+K2021,"Silver capsule, 5 g",Caps & Foils,EACH
+G2022,"Tin foil disc, 5 ml",Caps & Foils,EACH
+B2023,"Aluminium boat, 5 g",Caps & Foils,EACH
+C2024,"Soil standard, 5 ml",Ref Standards,EACH
+D2025,"Coal standard, 5 g",Ref Standards,EACH
+H2026,"Steel standard, 5 ml",Ref Standards,EACH
+E2027,"Acetanilide standard, 5 g",Ref Standards,EACH
+D2028,"Soil standard, 5 ml",Ref Standards,EACH
+F2029,"Coal standard, 5 g",Ref Standards,EACH
+H2030,"Steel standard, 5 ml",Ref Standards,EACH
+B2031,"Acetanilide standard, 5 g",Ref Standards,EACH
+D2032,"Soil standard, 5 ml",Ref Standards,EACH
+G2033,"Coal standard, 5 g",Ref Standards,EACH
+A2034,"Steel standard, 5 ml",Ref Standards,EACH
+F2035,"Acetanilide standard, 5 g",Ref Standards,EACH
+E2036,"Copper oxide wire, 5 ml",Reagents,EACH
+H2037,"Tungstic oxide, 5 g",Reagents,EACH
+C2038,"Magnesium perchlorate, 5 ml",Reagents,EACH
+C2039,"Sodium hydroxide on silica, 5 g",Reagents,EACH
+A2040,"Copper oxide wire, 5 ml",Reagents,EACH
+E2041,"Tungstic oxide, 5 g",Reagents,EACH
+E2042,"Magnesium perchlorate, 5 ml",Reagents,EACH
+F2043,"Sodium hydroxide on silica, 5 g",Reagents,EACH
+C2044,"Copper oxide wire, 5 ml",Reagents,EACH
+B2045,"Tungstic oxide, 5 g",Reagents,EACH
+B2046,"Magnesium perchlorate, 5 ml",Reagents,EACH
+B2047,"Sodium hydroxide on silica, 5 g",Reagents,EACH
+H2048,"Combustion tube, 5 ml",Spares,EACH
+J2049,"O-ring kit, 5 g",Spares,EACH
+A2050,"Furnace element, 5 ml",Spares,EACH
+J2051,"Quartz wool pack, 5 g",Spares,EACH
+E2052,"Combustion tube, 5 ml",Spares,EACH
+K2053,"O-ring kit, 5 g",Spares,EACH
+G2054,"Furnace element, 5 ml",Spares,EACH
+A2055,"Quartz wool pack, 5 g",Spares,EACH
+C2056,"Combustion tube, 5 ml",Spares,EACH
+E2057,"O-ring kit, 5 g",Spares,EACH
+J2058,"Furnace element, 5 ml",Spares,EACH
+F2059,"Quartz wool pack, 5 g",Spares,EACH
+NS,Non-stock / free text line,Non-stock,EACH

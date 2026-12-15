@@ -1,0 +1,12 @@
+unit,source_code,group_family
+RIDGEBACK,CRU,Crucibles
+RIDGEBACK,CAP,Capsules and foils
+RIDGEBACK,STD,Reference standards
+RIDGEBACK,RGT,Reagents
+RIDGEBACK,SPR,Instrument spares
+WEXCOMBE,Crucibles,Crucibles
+WEXCOMBE,Caps & Foils,Capsules and foils
+WEXCOMBE,Ref Standards,Reference standards
+WEXCOMBE,Reagents,Reagents
+WEXCOMBE,Spares,Instrument spares
+WEXCOMBE,Non-stock,Other and non-stock
