@@ -1,11 +1,384 @@
 {
-  "generated_at": "2026-01-01T00:00:00Z",
+  "data_loaded_at": "2026-10-02T03:14:07Z",
+  "currency": "USD",
   "rows": [
-    { "month": "2025-10", "unit": "RIDGEBACK", "currency": "USD", "revenue": 120000, "margin_pct": 0.41 },
-    { "month": "2025-10", "unit": "WEXCOMBE", "currency": "GBP", "revenue": 60000, "margin_pct": 0.52 },
-    { "month": "2025-11", "unit": "RIDGEBACK", "currency": "USD", "revenue": 135000, "margin_pct": 0.43 },
-    { "month": "2025-11", "unit": "WEXCOMBE", "currency": "GBP", "revenue": 20000, "margin_pct": 0.58 },
-    { "month": "2025-12", "unit": "RIDGEBACK", "currency": "USD", "revenue": 98000, "margin_pct": 0.39 },
-    { "month": "2025-12", "unit": "WEXCOMBE", "currency": "GBP", "revenue": 71000, "margin_pct": 0.5 }
+    {
+      "month": "2025-01",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 863749.21,
+      "costed_revenue_usd": 863749.21,
+      "cost_usd": 477549.48,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-01",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 701806.91,
+      "costed_revenue_usd": 648484.35,
+      "cost_usd": 340524.68,
+      "ns_revenue_usd": 53322.56,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-02",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 869070.87,
+      "costed_revenue_usd": 869070.87,
+      "cost_usd": 442457.25,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-02",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 743637.5,
+      "costed_revenue_usd": 669322.84,
+      "cost_usd": 379273.0,
+      "ns_revenue_usd": 74314.66,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-03",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 972275.66,
+      "costed_revenue_usd": 972275.66,
+      "cost_usd": 514125.86,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-03",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 838836.43,
+      "costed_revenue_usd": 760990.87,
+      "cost_usd": 419183.79,
+      "ns_revenue_usd": 77845.56,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-04",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 957967.32,
+      "costed_revenue_usd": 957967.32,
+      "cost_usd": 509319.03,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-04",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 1000425.46,
+      "costed_revenue_usd": 878839.79,
+      "cost_usd": 480563.53,
+      "ns_revenue_usd": 121585.67,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-05",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 945480.29,
+      "costed_revenue_usd": 945480.29,
+      "cost_usd": 514093.72,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-05",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 997028.54,
+      "costed_revenue_usd": 920327.12,
+      "cost_usd": 517724.91,
+      "ns_revenue_usd": 76701.42,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-06",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 779006.01,
+      "costed_revenue_usd": 779006.01,
+      "cost_usd": 406294.37,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-06",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 844044.22,
+      "costed_revenue_usd": 761180.05,
+      "cost_usd": 414649.57,
+      "ns_revenue_usd": 82864.17,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-07",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 818315.38,
+      "costed_revenue_usd": 818315.38,
+      "cost_usd": 435090.36,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-07",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 688958.9,
+      "costed_revenue_usd": 597454.56,
+      "cost_usd": 326964.05,
+      "ns_revenue_usd": 91504.34,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-08",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 903118.26,
+      "costed_revenue_usd": 903118.26,
+      "cost_usd": 495251.19,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-08",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 727844.6,
+      "costed_revenue_usd": 643000.44,
+      "cost_usd": 346332.29,
+      "ns_revenue_usd": 84844.16,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-09",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 972664.35,
+      "costed_revenue_usd": 972664.35,
+      "cost_usd": 496245.94,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-09",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 827669.24,
+      "costed_revenue_usd": 762934.83,
+      "cost_usd": 431386.71,
+      "ns_revenue_usd": 64734.41,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-10",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 1024409.84,
+      "costed_revenue_usd": 1024409.84,
+      "cost_usd": 550858.25,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-10",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 899294.3,
+      "costed_revenue_usd": 812567.95,
+      "cost_usd": 438942.03,
+      "ns_revenue_usd": 86726.35,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-11",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 1015975.62,
+      "costed_revenue_usd": 1015975.62,
+      "cost_usd": 552481.86,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-11",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 884043.98,
+      "costed_revenue_usd": 776593.28,
+      "cost_usd": 428093.03,
+      "ns_revenue_usd": 107450.7,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-12",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 857211.67,
+      "costed_revenue_usd": 857211.67,
+      "cost_usd": 437966.23,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2025-12",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 747307.59,
+      "costed_revenue_usd": 672340.17,
+      "cost_usd": 367994.97,
+      "ns_revenue_usd": 74967.42,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-01",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 1032871.06,
+      "costed_revenue_usd": 1032871.06,
+      "cost_usd": 562749.78,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-01",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 774308.08,
+      "costed_revenue_usd": 683933.43,
+      "cost_usd": 382129.78,
+      "ns_revenue_usd": 90374.65,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-02",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 1083733.15,
+      "costed_revenue_usd": 1083733.15,
+      "cost_usd": 575787.44,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-02",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 816164.43,
+      "costed_revenue_usd": 718355.81,
+      "cost_usd": 408820.95,
+      "ns_revenue_usd": 97808.62,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-03",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 1034933.82,
+      "costed_revenue_usd": 1034933.82,
+      "cost_usd": 556325.73,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-03",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 1042598.38,
+      "costed_revenue_usd": 943697.07,
+      "cost_usd": 535412.83,
+      "ns_revenue_usd": 98901.31,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-04",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 978077.07,
+      "costed_revenue_usd": 978077.07,
+      "cost_usd": 509103.18,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-04",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 953148.0,
+      "costed_revenue_usd": 864349.81,
+      "cost_usd": 495227.62,
+      "ns_revenue_usd": 88798.19,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-05",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 955456.13,
+      "costed_revenue_usd": 955456.13,
+      "cost_usd": 503321.4,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-05",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 889507.4,
+      "costed_revenue_usd": 833430.04,
+      "cost_usd": 461951.29,
+      "ns_revenue_usd": 56077.36,
+      "fx_unconfirmed": true
+    },
+    {
+      "month": "2026-06",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 976414.08,
+      "costed_revenue_usd": 976414.08,
+      "cost_usd": 523297.18,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-06",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 909001.38,
+      "costed_revenue_usd": 828621.08,
+      "cost_usd": 469448.79,
+      "ns_revenue_usd": 80380.3,
+      "fx_unconfirmed": true
+    },
+    {
+      "month": "2026-07",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 940633.62,
+      "costed_revenue_usd": 940633.62,
+      "cost_usd": 498517.54,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-07",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 813128.42,
+      "costed_revenue_usd": 715607.26,
+      "cost_usd": 402869.03,
+      "ns_revenue_usd": 97521.16,
+      "fx_unconfirmed": true
+    },
+    {
+      "month": "2026-08",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 875657.54,
+      "costed_revenue_usd": 875657.54,
+      "cost_usd": 468604.61,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-08",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 746565.81,
+      "costed_revenue_usd": 677581.29,
+      "cost_usd": 370135.6,
+      "ns_revenue_usd": 68984.52,
+      "fx_unconfirmed": true
+    },
+    {
+      "month": "2026-09",
+      "unit": "RIDGEBACK",
+      "revenue_usd": 981348.43,
+      "costed_revenue_usd": 981348.43,
+      "cost_usd": 514830.11,
+      "ns_revenue_usd": 0.0,
+      "fx_unconfirmed": false
+    },
+    {
+      "month": "2026-09",
+      "unit": "WEXCOMBE",
+      "revenue_usd": 956978.38,
+      "costed_revenue_usd": 872387.28,
+      "cost_usd": 498899.06,
+      "ns_revenue_usd": 84591.1,
+      "fx_unconfirmed": true
+    }
   ]
 }
