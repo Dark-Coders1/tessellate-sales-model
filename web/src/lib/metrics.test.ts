@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { marginPct, revenueByMonth, totalRevenue } from './metrics';
+import { filterByUnit, marginPct, revenueByMonth, totalRevenue } from './metrics';
 import type { MonthlySalesRow } from './contract';
 
 // Different revenue per row: costed 1000 at 60% margin and 3000 at 20% margin.
@@ -28,5 +28,25 @@ describe('metrics', () => {
       { month: '2026-01', revenue: 1000 },
       { month: '2026-02', revenue: 3500 },
     ]);
+  });
+
+  it('filters by unit, GROUP keeps every row', () => {
+    expect(filterByUnit(rows, 'GROUP')).toHaveLength(2);
+    expect(filterByUnit(rows, 'RIDGEBACK').map((r) => r.unit)).toEqual(['RIDGEBACK']);
+    expect(totalRevenue(filterByUnit(rows, 'WEXCOMBE'))).toBe(3500);
+    expect(
+      totalRevenue(filterByUnit(rows, 'RIDGEBACK')) + totalRevenue(filterByUnit(rows, 'WEXCOMBE')),
+    ).toBe(totalRevenue(rows));
+  });
+
+  it('leaves NS revenue out of the margin denominator', () => {
+    // Wexcombe: revenue 3500 includes 500 NS. Margin uses costed 3000: (3000 - 2400) / 3000 = 20%, not 600 / 3500.
+    expect(marginPct(filterByUnit(rows, 'WEXCOMBE'))).toBeCloseTo(0.2);
+  });
+
+  it('gives finite numbers and no points for empty input', () => {
+    expect(Number.isFinite(totalRevenue([]))).toBe(true);
+    expect(Number.isFinite(marginPct([]))).toBe(true);
+    expect(revenueByMonth([])).toEqual([]);
   });
 });

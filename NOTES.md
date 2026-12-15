@@ -56,13 +56,17 @@ freight (C8): the data, the finance match or the brief already answers them.
 - **Two starter bugs fixed:** margin was a plain average of monthly percentages, so a small month counted as
   much as a large one; and total revenue added GBP and USD together. The test now uses months of different size,
   so the old margin bug fails it.
-- The page now shows an error message when the data file does not load, instead of showing zeros.
+- The page has separate loading, error (failed fetch, bad HTTP status, malformed file) and empty states, so it
+  never shows USD 0 or 0.0% as if they were real figures.
+- A selector switches between Group, Ridgeback and Wexcombe; the tiles and the chart follow it. The page shows
+  the period covered and a "Data loaded" line from `data_loaded_at`, says that margin leaves out `NS` lines (A5),
+  and notes when the selection includes Wexcombe months with estimated or unconfirmed rates (A3, A4).
+- Front-end tests (pure functions, `cd web && npm test`): company filter, weighted margin with months of
+  different size, `NS` revenue left out of the margin, empty input gives no NaN, months ordered oldest first.
 
 ## 6. Left out, and what comes next
 
-Not built yet: switching between group and each company, a "data last loaded" line, loading and empty
-states, a top customer table, a product family table, more front-end tests and a CI workflow.
-Next, in that order. After that: pick up the answers to section 3 and rerun.
+Not built yet: a top customer table, a product family table and a CI workflow. Next, in that order. After that: pick up the answers to section 3 and rerun.
 
 Open: the brief asked for the work by 13 December 2026; an extension still needs to be agreed with the
 assessors (DESIGN.md section 9).

@@ -80,3 +80,22 @@ body {
 .chart-area {
   height: 320px;
 }
+
+.page-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  align-items: baseline;
+  color: var(--muted);
+  margin-bottom: 1rem;
+}
+
+.note {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0 0 1rem;
+}
+
+.state-error {
+  color: #a12a2a;
+}

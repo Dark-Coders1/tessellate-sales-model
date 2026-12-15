@@ -8,3 +8,10 @@ export function formatUsd(value: number): string {
 export function formatPct(value: number): string {
   return percent.format(value);
 }
+
+const dateTime = new Intl.DateTimeFormat('en-GB', { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' });
+
+/** ISO timestamp as e.g. "2 Oct 2026, 03:14 UTC". */
+export function formatDateTime(iso: string): string {
+  return `${dateTime.format(new Date(iso))} UTC`;
+}

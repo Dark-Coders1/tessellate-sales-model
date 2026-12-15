@@ -22,3 +22,10 @@ export function revenueByMonth(rows: MonthlySalesRow[]): { month: string; revenu
     .sort(([a], [b]) => a.localeCompare(b))
     .map(([month, revenue]) => ({ month, revenue }));
 }
+
+export type UnitChoice = 'GROUP' | 'RIDGEBACK' | 'WEXCOMBE';
+
+/** Rows for one company, or all rows for 'GROUP'. */
+export function filterByUnit(rows: MonthlySalesRow[], unit: UnitChoice): MonthlySalesRow[] {
+  return unit === 'GROUP' ? rows : rows.filter((row) => row.unit === unit);
+}
