@@ -3,7 +3,7 @@ import { KpiTile } from '../components/KpiTile';
 import { TrendChart } from '../components/TrendChart';
 import type { SalesMonthlyFile } from '../lib/contract';
 import { formatDateTime, formatPct, formatUsd } from '../lib/format';
-import { filterByUnit, marginPct, revenueByMonth, totalRevenue, type UnitChoice } from '../lib/metrics';
+import { filterByUnit, marginPct, revenueByMonth, topCustomers, totalRevenue, type UnitChoice } from '../lib/metrics';
 
 const UNIT_OPTIONS: { value: UnitChoice; label: string }[] = [
   { value: 'GROUP', label: 'Group' },
@@ -23,7 +23,7 @@ export function SalesOverview() {
         return response.json();
       })
       .then((data: SalesMonthlyFile) => {
-        if (!data || !Array.isArray(data.rows) || typeof data.data_loaded_at !== 'string') {
+        if (!data || !Array.isArray(data.rows) || typeof data.data_loaded_at !== 'string' || !Array.isArray(data.customers?.rows)) {
           throw new Error('the data file is not in the expected format');
         }
         setSalesData(data);
@@ -60,7 +60,9 @@ export function SalesOverview() {
 
   const rows = filterByUnit(salesData.rows, unit);
   const monthlyRevenue = revenueByMonth(rows);
-  const unitLabel = UNIT_OPTIONS.find((option) => option.value === unit)!.label;
+  const labelOf = (value: string) => UNIT_OPTIONS.find((option) => option.value === value)?.label ?? value;
+  const unitLabel = labelOf(unit);
+  const customers = topCustomers(filterByUnit(salesData.customers.rows, unit));
 
   return (
     <div className="page">
@@ -92,6 +94,38 @@ export function SalesOverview() {
         </p>
       )}
       <TrendChart points={monthlyRevenue} />
+      <div className="chart-card">
+        <h2>
+          Top customers, {salesData.customers.from} to {salesData.customers.to}
+        </h2>
+        {customers.length === 0 ? (
+          <p className="note">No customer sales in this period.</p>
+        ) : (
+          <table className="data-table">
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>Customer</th>
+                <th>Bought from</th>
+                <th className="num">Revenue</th>
+                <th className="num">Gross margin</th>
+              </tr>
+            </thead>
+            <tbody>
+              {customers.map((customer, index) => (
+                <tr key={customer.name}>
+                  <td>{index + 1}</td>
+                  <td>{customer.name}</td>
+                  <td>{customer.units.map(labelOf).join(' + ')}</td>
+                  <td className="num">{formatUsd(customer.revenue)}</td>
+                  <td className="num">{customer.margin === null ? '—' : formatPct(customer.margin)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        )}
+        <p className="note">Customers with the same VAT number in both companies count as one. Intercompany sales are left out.</p>
+      </div>
     </div>
   );
 }

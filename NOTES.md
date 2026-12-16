@@ -58,15 +58,18 @@ freight (C8): the data, the finance match or the brief already answers them.
   so the old margin bug fails it.
 - The page has separate loading, error (failed fetch, bad HTTP status, malformed file) and empty states, so it
   never shows USD 0 or 0.0% as if they were real figures.
-- A selector switches between Group, Ridgeback and Wexcombe; the tiles and the chart follow it. The page shows
+- A selector switches between Group, Ridgeback and Wexcombe; the tiles, the chart and the customer table follow it. The page shows
   the period covered and a "Data loaded" line from `data_loaded_at`, says that margin leaves out `NS` lines (A5),
   and notes when the selection includes Wexcombe months with estimated or unconfirmed rates (A3, A4).
+- A top five customer table for the latest year to date (January to September 2026). For Group it shows the
+  same five customers and margins as ANSWERS.md question 2. Added after the four hours (see section 8).
 - Front-end tests (pure functions, `cd web && npm test`): company filter, weighted margin with months of
-  different size, `NS` revenue left out of the margin, empty input gives no NaN, months ordered oldest first.
+  different size, `NS` revenue left out of the margin, empty input gives no NaN, months ordered oldest first,
+  merged customers added up before ranking.
 
 ## 6. Left out, and what comes next
 
-Not built yet: a top customer table, a product family table and a CI workflow. Next, in that order. After that: pick up the answers to section 3 and rerun.
+Not built yet: a product family table and a CI workflow. Next, in that order. After that: pick up the answers to section 3 and rerun.
 
 Open: the brief asked for the work by 13 December 2026; an extension still needs to be agreed with the
 assessors (DESIGN.md section 9).
@@ -81,3 +84,4 @@ explore the data. Every number was checked against the finance totals and the in
 ## 8. Time spent
 
 - TODO (author): actual working time.
+- The top customer table was added after the four hours, when I went over the work again.

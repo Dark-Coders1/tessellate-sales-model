@@ -22,9 +22,22 @@ export interface MonthlySalesRow {
   fx_unconfirmed: boolean;
 }
 
+/** One group customer in one unit, for the customer table. Same money rules as MonthlySalesRow. */
+export interface CustomerSalesRow {
+  unit: string;
+  /** Same id in both units for the VAT-matched customers (DESIGN.md A6). */
+  group_customer_id: string;
+  group_customer_name: string;
+  revenue_usd: number;
+  costed_revenue_usd: number;
+  cost_usd: number;
+}
+
 export interface SalesMonthlyFile {
   /** Latest _fivetran_synced in the raw data (ISO-8601 UTC). */
   data_loaded_at: string;
   currency: 'USD';
   rows: MonthlySalesRow[];
+  /** Latest year to date, from and to as YYYY-MM. */
+  customers: { from: string; to: string; rows: CustomerSalesRow[] };
 }

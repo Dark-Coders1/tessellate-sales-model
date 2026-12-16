@@ -380,5 +380,1587 @@
       "ns_revenue_usd": 84591.1,
       "fx_unconfirmed": true
     }
-  ]
+  ],
+  "customers": {
+    "from": "2026-01",
+    "to": "2026-09",
+    "rows": [
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "CORVANE",
+        "group_customer_name": "Corvane Petrochemical Testing",
+        "revenue_usd": 331024.75,
+        "costed_revenue_usd": 331024.75,
+        "cost_usd": 184026.32
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "CORVANE",
+        "group_customer_name": "Corvane Petrochemical Testing",
+        "revenue_usd": 517473.34,
+        "costed_revenue_usd": 483249.06,
+        "cost_usd": 295955.25
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "HALDEN",
+        "group_customer_name": "Halden Geoscience Group",
+        "revenue_usd": 74637.46,
+        "costed_revenue_usd": 74637.46,
+        "cost_usd": 47616.08
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "HALDEN",
+        "group_customer_name": "Halden Geoscience Group",
+        "revenue_usd": 193263.86,
+        "costed_revenue_usd": 187068.87,
+        "cost_usd": 107900.54
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "MERIDALE",
+        "group_customer_name": "Meridale Agri-Science",
+        "revenue_usd": 70332.36,
+        "costed_revenue_usd": 70332.36,
+        "cost_usd": 36036.96
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "MERIDALE",
+        "group_customer_name": "Meridale Agri-Science",
+        "revenue_usd": 79967.95,
+        "costed_revenue_usd": 70730.5,
+        "cost_usd": 41610.07
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001200",
+        "group_customer_name": "Coldwater Research Institute LLC",
+        "revenue_usd": 32539.14,
+        "costed_revenue_usd": 32539.14,
+        "cost_usd": 16678.43
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001207",
+        "group_customer_name": "Ulverdale Soil & Water Labs Corp",
+        "revenue_usd": 85967.02,
+        "costed_revenue_usd": 85967.02,
+        "cost_usd": 46790.16
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001214",
+        "group_customer_name": "Tideway Petrochem Testing Inc",
+        "revenue_usd": 53825.31,
+        "costed_revenue_usd": 53825.31,
+        "cost_usd": 23648.52
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001221",
+        "group_customer_name": "Ivel Agri-Science",
+        "revenue_usd": 54525.55,
+        "costed_revenue_usd": 54525.55,
+        "cost_usd": 28058.96
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001228",
+        "group_customer_name": "Rookhope Analytical Services Inc",
+        "revenue_usd": 40238.77,
+        "costed_revenue_usd": 40238.77,
+        "cost_usd": 21770.01
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001235",
+        "group_customer_name": "Northmere Isotope Lab LLC",
+        "revenue_usd": 28169.98,
+        "costed_revenue_usd": 28169.98,
+        "cost_usd": 16684.22
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001242",
+        "group_customer_name": "Nettleby Food Testing Corp",
+        "revenue_usd": 26114.34,
+        "costed_revenue_usd": 26114.34,
+        "cost_usd": 13023.43
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001249",
+        "group_customer_name": "Briarfield Petrochem Testing Inc",
+        "revenue_usd": 6906.8,
+        "costed_revenue_usd": 6906.8,
+        "cost_usd": 3395.98
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001256",
+        "group_customer_name": "Vantry Isotope Lab Corp",
+        "revenue_usd": 68078.27,
+        "costed_revenue_usd": 68078.27,
+        "cost_usd": 42243.45
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001263",
+        "group_customer_name": "Rookhope Geoscience",
+        "revenue_usd": 30894.71,
+        "costed_revenue_usd": 30894.71,
+        "cost_usd": 14897.64
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001270",
+        "group_customer_name": "Hollin Food Testing LLC",
+        "revenue_usd": 66377.28,
+        "costed_revenue_usd": 66377.28,
+        "cost_usd": 34901.89
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001277",
+        "group_customer_name": "Briarfield Diagnostics Corp",
+        "revenue_usd": 34947.13,
+        "costed_revenue_usd": 34947.13,
+        "cost_usd": 20904.84
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001284",
+        "group_customer_name": "Coldwater Geoscience LLC",
+        "revenue_usd": 36142.68,
+        "costed_revenue_usd": 36142.68,
+        "cost_usd": 16574.5
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001291",
+        "group_customer_name": "Coldwater Mining Assay Inc",
+        "revenue_usd": 471607.8,
+        "costed_revenue_usd": 471607.8,
+        "cost_usd": 231168.04
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001298",
+        "group_customer_name": "Wyndham University Inc",
+        "revenue_usd": 20622.07,
+        "costed_revenue_usd": 20622.07,
+        "cost_usd": 8351.0
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001305",
+        "group_customer_name": "Yarrow Petrochem Testing Inc",
+        "revenue_usd": 17758.35,
+        "costed_revenue_usd": 17758.35,
+        "cost_usd": 6989.32
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001312",
+        "group_customer_name": "Wyndham Metallurgical Labs LLC",
+        "revenue_usd": 64251.93,
+        "costed_revenue_usd": 64251.93,
+        "cost_usd": 35924.39
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001319",
+        "group_customer_name": "Ivel Biosciences LLC",
+        "revenue_usd": 122267.22,
+        "costed_revenue_usd": 122267.22,
+        "cost_usd": 65959.67
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001326",
+        "group_customer_name": "Kestrel University LLC",
+        "revenue_usd": 51903.07,
+        "costed_revenue_usd": 51903.07,
+        "cost_usd": 28280.47
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001333",
+        "group_customer_name": "Thornaby Biosciences Inc",
+        "revenue_usd": 34223.2,
+        "costed_revenue_usd": 34223.2,
+        "cost_usd": 19865.53
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001340",
+        "group_customer_name": "Yarrow University LLC",
+        "revenue_usd": 132202.97,
+        "costed_revenue_usd": 132202.97,
+        "cost_usd": 69137.53
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001347",
+        "group_customer_name": "ALDBROOK GEOSCIENCE CORP",
+        "revenue_usd": 31568.91,
+        "costed_revenue_usd": 31568.91,
+        "cost_usd": 17277.36
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001354",
+        "group_customer_name": "Verdant Diagnostics Corp",
+        "revenue_usd": 157903.09,
+        "costed_revenue_usd": 157903.09,
+        "cost_usd": 82380.58
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001361",
+        "group_customer_name": "Driftwood Agri-Science",
+        "revenue_usd": 30193.75,
+        "costed_revenue_usd": 30193.75,
+        "cost_usd": 16437.55
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001368",
+        "group_customer_name": "Bexmoor Mining Assay",
+        "revenue_usd": 458585.18,
+        "costed_revenue_usd": 458585.18,
+        "cost_usd": 244464.84
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001375",
+        "group_customer_name": "Carrow Mining Assay Corp",
+        "revenue_usd": 32734.1,
+        "costed_revenue_usd": 32734.1,
+        "cost_usd": 21611.61
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001382",
+        "group_customer_name": "Hollin University Inc",
+        "revenue_usd": 92258.66,
+        "costed_revenue_usd": 92258.66,
+        "cost_usd": 48038.72
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001389",
+        "group_customer_name": "Marlowe Agri-Science Inc",
+        "revenue_usd": 25729.67,
+        "costed_revenue_usd": 25729.67,
+        "cost_usd": 12888.01
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001396",
+        "group_customer_name": "Highmoor Mining Assay LLC",
+        "revenue_usd": 25294.38,
+        "costed_revenue_usd": 25294.38,
+        "cost_usd": 14005.84
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001403",
+        "group_customer_name": "Harlow Agri-Science Corp",
+        "revenue_usd": 42563.09,
+        "costed_revenue_usd": 42563.09,
+        "cost_usd": 22202.44
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001410",
+        "group_customer_name": "Coldwater Environmental Labs Inc",
+        "revenue_usd": 46037.87,
+        "costed_revenue_usd": 46037.87,
+        "cost_usd": 24690.18
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001417",
+        "group_customer_name": "Harlow Metallurgical Labs",
+        "revenue_usd": 65460.8,
+        "costed_revenue_usd": 65460.8,
+        "cost_usd": 29403.86
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001424",
+        "group_customer_name": "Briarfield Metallurgical Labs Corp",
+        "revenue_usd": 2763.31,
+        "costed_revenue_usd": 2763.31,
+        "cost_usd": 988.08
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001431",
+        "group_customer_name": "Greystone Diagnostics",
+        "revenue_usd": 33937.04,
+        "costed_revenue_usd": 33937.04,
+        "cost_usd": 19937.25
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001438",
+        "group_customer_name": "Larkfield Soil & Water Labs Corp",
+        "revenue_usd": 181507.66,
+        "costed_revenue_usd": 181507.66,
+        "cost_usd": 108994.32
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001445",
+        "group_customer_name": "Greystone Soil & Water Labs Corp",
+        "revenue_usd": 44896.81,
+        "costed_revenue_usd": 44896.81,
+        "cost_usd": 27009.07
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001452",
+        "group_customer_name": "Oakhurst Biosciences Inc",
+        "revenue_usd": 261048.31,
+        "costed_revenue_usd": 261048.31,
+        "cost_usd": 134853.44
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001459",
+        "group_customer_name": "Rookhope Mining Assay LLC",
+        "revenue_usd": 28977.8,
+        "costed_revenue_usd": 28977.8,
+        "cost_usd": 15881.36
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001466",
+        "group_customer_name": "Lindow Mining Assay Corp",
+        "revenue_usd": 38239.25,
+        "costed_revenue_usd": 38239.25,
+        "cost_usd": 22774.28
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001473",
+        "group_customer_name": "Ivel Environmental Labs",
+        "revenue_usd": 55407.95,
+        "costed_revenue_usd": 55407.95,
+        "cost_usd": 28180.36
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001480",
+        "group_customer_name": "Ivel Analytical Services Corp",
+        "revenue_usd": 38264.66,
+        "costed_revenue_usd": 38264.66,
+        "cost_usd": 21552.95
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001487",
+        "group_customer_name": "Quillon Research Institute",
+        "revenue_usd": 48351.41,
+        "costed_revenue_usd": 48351.41,
+        "cost_usd": 30429.79
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001494",
+        "group_customer_name": "Oakhurst Diagnostics Inc",
+        "revenue_usd": 67639.96,
+        "costed_revenue_usd": 67639.96,
+        "cost_usd": 42481.06
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001501",
+        "group_customer_name": "Oakhurst Agri-Science",
+        "revenue_usd": 213104.82,
+        "costed_revenue_usd": 213104.82,
+        "cost_usd": 126044.7
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001515",
+        "group_customer_name": "Penhallow Food Testing Corp",
+        "revenue_usd": 56752.84,
+        "costed_revenue_usd": 56752.84,
+        "cost_usd": 33043.35
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001522",
+        "group_customer_name": "Univ. of Tolland - Chemistry",
+        "revenue_usd": 14600.91,
+        "costed_revenue_usd": 14600.91,
+        "cost_usd": 5142.72
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001529",
+        "group_customer_name": "Oakhurst Petrochem Testing LLC",
+        "revenue_usd": 19423.69,
+        "costed_revenue_usd": 19423.69,
+        "cost_usd": 9165.25
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001536",
+        "group_customer_name": "Vantry Agri-Science Inc",
+        "revenue_usd": 13815.41,
+        "costed_revenue_usd": 13815.41,
+        "cost_usd": 6782.83
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001543",
+        "group_customer_name": "Aldbrook Petrochem Testing Inc",
+        "revenue_usd": 9978.31,
+        "costed_revenue_usd": 9978.31,
+        "cost_usd": 4688.91
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001550",
+        "group_customer_name": "Rookhope Research Institute Inc",
+        "revenue_usd": 13160.67,
+        "costed_revenue_usd": 13160.67,
+        "cost_usd": 6218.57
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001557",
+        "group_customer_name": "Dunmere Environmental Labs Inc",
+        "revenue_usd": 17496.41,
+        "costed_revenue_usd": 17496.41,
+        "cost_usd": 7084.33
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001564",
+        "group_customer_name": "Ashcombe Isotope Lab Inc",
+        "revenue_usd": 98832.16,
+        "costed_revenue_usd": 98832.16,
+        "cost_usd": 48140.49
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001571",
+        "group_customer_name": "Tideway Isotope Lab Corp",
+        "revenue_usd": 75403.41,
+        "costed_revenue_usd": 75403.41,
+        "cost_usd": 40264.89
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001578",
+        "group_customer_name": "Kestrel Environmental Labs",
+        "revenue_usd": 66865.54,
+        "costed_revenue_usd": 66865.54,
+        "cost_usd": 35453.53
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001585",
+        "group_customer_name": "Eastlake University",
+        "revenue_usd": 26339.64,
+        "costed_revenue_usd": 26339.64,
+        "cost_usd": 13387.39
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001592",
+        "group_customer_name": "Hollin Agri-Science LLC",
+        "revenue_usd": 13119.54,
+        "costed_revenue_usd": 13119.54,
+        "cost_usd": 6672.05
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001599",
+        "group_customer_name": "ALDBROOK ANALYTICAL SERVICES CORP",
+        "revenue_usd": 64947.95,
+        "costed_revenue_usd": 64947.95,
+        "cost_usd": 31807.45
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001606",
+        "group_customer_name": "Larkfield Materials Institute Corp",
+        "revenue_usd": 6190.56,
+        "costed_revenue_usd": 6190.56,
+        "cost_usd": 3185.66
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001613",
+        "group_customer_name": "Nettleby Soil & Water Labs LLC",
+        "revenue_usd": 40050.81,
+        "costed_revenue_usd": 40050.81,
+        "cost_usd": 17379.1
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001620",
+        "group_customer_name": "Fenwick Diagnostics Corp",
+        "revenue_usd": 20956.96,
+        "costed_revenue_usd": 20956.96,
+        "cost_usd": 13122.81
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001634",
+        "group_customer_name": "Selwick Petrochem Testing",
+        "revenue_usd": 86827.65,
+        "costed_revenue_usd": 86827.65,
+        "cost_usd": 46605.94
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001641",
+        "group_customer_name": "Briarfield Geoscience Corp",
+        "revenue_usd": 27965.12,
+        "costed_revenue_usd": 27965.12,
+        "cost_usd": 17765.09
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001648",
+        "group_customer_name": "Briarfield Materials Institute",
+        "revenue_usd": 413463.91,
+        "costed_revenue_usd": 413463.91,
+        "cost_usd": 204960.71
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001655",
+        "group_customer_name": "Driftwood Materials Institute",
+        "revenue_usd": 42709.92,
+        "costed_revenue_usd": 42709.92,
+        "cost_usd": 20640.85
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001662",
+        "group_customer_name": "Verdant Research Institute Corp",
+        "revenue_usd": 49505.36,
+        "costed_revenue_usd": 49505.36,
+        "cost_usd": 27766.98
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001669",
+        "group_customer_name": "Driftwood University Corp",
+        "revenue_usd": 18846.33,
+        "costed_revenue_usd": 18846.33,
+        "cost_usd": 9035.35
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001676",
+        "group_customer_name": "Yarrow Isotope Lab",
+        "revenue_usd": 73563.46,
+        "costed_revenue_usd": 73563.46,
+        "cost_usd": 35899.24
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001683",
+        "group_customer_name": "Ashcombe Research Institute LLC",
+        "revenue_usd": 34006.82,
+        "costed_revenue_usd": 34006.82,
+        "cost_usd": 16970.04
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001690",
+        "group_customer_name": "Zennor Environmental Labs LLC",
+        "revenue_usd": 488161.4,
+        "costed_revenue_usd": 488161.4,
+        "cost_usd": 248673.5
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001697",
+        "group_customer_name": "Fenwick Geoscience LLC",
+        "revenue_usd": 33622.78,
+        "costed_revenue_usd": 33622.78,
+        "cost_usd": 17674.54
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001711",
+        "group_customer_name": "Larkfield Metallurgical Labs Inc",
+        "revenue_usd": 51789.91,
+        "costed_revenue_usd": 51789.91,
+        "cost_usd": 33202.3
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001718",
+        "group_customer_name": "Highmoor Isotope Lab Corp",
+        "revenue_usd": 28620.82,
+        "costed_revenue_usd": 28620.82,
+        "cost_usd": 17314.53
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001725",
+        "group_customer_name": "Greystone Mining Assay",
+        "revenue_usd": 9860.3,
+        "costed_revenue_usd": 9860.3,
+        "cost_usd": 4448.73
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001732",
+        "group_customer_name": "Marlowe Analytical Services Inc",
+        "revenue_usd": 739379.32,
+        "costed_revenue_usd": 739379.32,
+        "cost_usd": 368770.15
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001739",
+        "group_customer_name": "Penhallow Environmental Labs LLC",
+        "revenue_usd": 23285.32,
+        "costed_revenue_usd": 23285.32,
+        "cost_usd": 11163.26
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001746",
+        "group_customer_name": "Aldbrook Metallurgical Labs",
+        "revenue_usd": 57422.17,
+        "costed_revenue_usd": 57422.17,
+        "cost_usd": 33307.27
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001753",
+        "group_customer_name": "Garrion Soil & Water Labs",
+        "revenue_usd": 35149.08,
+        "costed_revenue_usd": 35149.08,
+        "cost_usd": 18543.32
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001760",
+        "group_customer_name": "Quillon Materials Institute Corp",
+        "revenue_usd": 32596.05,
+        "costed_revenue_usd": 32596.05,
+        "cost_usd": 14197.8
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001767",
+        "group_customer_name": "Zennor Mining Assay Corp",
+        "revenue_usd": 69681.36,
+        "costed_revenue_usd": 69681.36,
+        "cost_usd": 40207.1
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001774",
+        "group_customer_name": "Pinewell Geoscience Inc",
+        "revenue_usd": 9537.03,
+        "costed_revenue_usd": 9537.03,
+        "cost_usd": 4219.18
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001781",
+        "group_customer_name": "Thornaby Environmental Labs LLC",
+        "revenue_usd": 171463.65,
+        "costed_revenue_usd": 171463.65,
+        "cost_usd": 93889.67
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001788",
+        "group_customer_name": "Quillon University",
+        "revenue_usd": 95749.68,
+        "costed_revenue_usd": 95749.68,
+        "cost_usd": 49484.75
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001795",
+        "group_customer_name": "Hollin Research Institute Corp",
+        "revenue_usd": 148421.44,
+        "costed_revenue_usd": 148421.44,
+        "cost_usd": 73447.01
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001802",
+        "group_customer_name": "Verdant Materials Institute Inc",
+        "revenue_usd": 71784.79,
+        "costed_revenue_usd": 71784.79,
+        "cost_usd": 37414.56
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001809",
+        "group_customer_name": "DRIFTWOOD PETROCHEM TESTING CORP",
+        "revenue_usd": 63712.83,
+        "costed_revenue_usd": 63712.83,
+        "cost_usd": 36252.92
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001816",
+        "group_customer_name": "Wyndham Soil & Water Labs LLC",
+        "revenue_usd": 34918.87,
+        "costed_revenue_usd": 34918.87,
+        "cost_usd": 14841.35
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001823",
+        "group_customer_name": "Pinewell Diagnostics",
+        "revenue_usd": 7842.07,
+        "costed_revenue_usd": 7842.07,
+        "cost_usd": 4343.26
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001830",
+        "group_customer_name": "Northmere Environmental Labs LLC",
+        "revenue_usd": 18689.35,
+        "costed_revenue_usd": 18689.35,
+        "cost_usd": 10211.91
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001837",
+        "group_customer_name": "Thornaby Metallurgical Labs Corp",
+        "revenue_usd": 50405.19,
+        "costed_revenue_usd": 50405.19,
+        "cost_usd": 26802.61
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001844",
+        "group_customer_name": "Driftwood Geoscience LLC",
+        "revenue_usd": 36464.24,
+        "costed_revenue_usd": 36464.24,
+        "cost_usd": 19336.39
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001851",
+        "group_customer_name": "Oakhurst Research Institute Corp",
+        "revenue_usd": 15319.27,
+        "costed_revenue_usd": 15319.27,
+        "cost_usd": 7752.85
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001865",
+        "group_customer_name": "Thornaby Materials Institute",
+        "revenue_usd": 26898.99,
+        "costed_revenue_usd": 26898.99,
+        "cost_usd": 14291.48
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001872",
+        "group_customer_name": "Ulverdale Agri-Science Inc",
+        "revenue_usd": 102106.37,
+        "costed_revenue_usd": 102106.37,
+        "cost_usd": 58866.95
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001879",
+        "group_customer_name": "Elstow University Corp",
+        "revenue_usd": 9231.13,
+        "costed_revenue_usd": 9231.13,
+        "cost_usd": 4787.6
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001893",
+        "group_customer_name": "Selwick Diagnostics",
+        "revenue_usd": 22470.88,
+        "costed_revenue_usd": 22470.88,
+        "cost_usd": 8666.98
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001900",
+        "group_customer_name": "Hollin Geoscience Corp",
+        "revenue_usd": 36668.04,
+        "costed_revenue_usd": 36668.04,
+        "cost_usd": 18737.17
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001907",
+        "group_customer_name": "Thornaby Research Institute",
+        "revenue_usd": 48079.1,
+        "costed_revenue_usd": 48079.1,
+        "cost_usd": 25382.63
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001914",
+        "group_customer_name": "Highmoor Analytical Services Inc",
+        "revenue_usd": 426622.39,
+        "costed_revenue_usd": 426622.39,
+        "cost_usd": 258670.29
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001921",
+        "group_customer_name": "Ashcombe Food Testing Corp",
+        "revenue_usd": 90649.41,
+        "costed_revenue_usd": 90649.41,
+        "cost_usd": 43221.36
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001928",
+        "group_customer_name": "Larkfield Geoscience",
+        "revenue_usd": 114933.22,
+        "costed_revenue_usd": 114933.22,
+        "cost_usd": 65509.17
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001935",
+        "group_customer_name": "Tideway Agri-Science Inc",
+        "revenue_usd": 23840.47,
+        "costed_revenue_usd": 23840.47,
+        "cost_usd": 13032.18
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001942",
+        "group_customer_name": "Wyndham Isotope Lab Inc",
+        "revenue_usd": 56250.94,
+        "costed_revenue_usd": 56250.94,
+        "cost_usd": 36005.0
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001949",
+        "group_customer_name": "Hollin Isotope Lab Corp",
+        "revenue_usd": 44069.47,
+        "costed_revenue_usd": 44069.47,
+        "cost_usd": 26963.72
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001956",
+        "group_customer_name": "Mossgiel Environmental Labs",
+        "revenue_usd": 69716.57,
+        "costed_revenue_usd": 69716.57,
+        "cost_usd": 37977.52
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001963",
+        "group_customer_name": "Rookhope University Corp",
+        "revenue_usd": 43966.17,
+        "costed_revenue_usd": 43966.17,
+        "cost_usd": 22898.77
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001970",
+        "group_customer_name": "Tideway Biosciences",
+        "revenue_usd": 63413.7,
+        "costed_revenue_usd": 63413.7,
+        "cost_usd": 31503.93
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001977",
+        "group_customer_name": "Greystone Petrochem Testing LLC",
+        "revenue_usd": 41358.27,
+        "costed_revenue_usd": 41358.27,
+        "cost_usd": 21552.6
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001984",
+        "group_customer_name": "Hollin Analytical Services",
+        "revenue_usd": 2898.91,
+        "costed_revenue_usd": 2898.91,
+        "cost_usd": 1598.62
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001991",
+        "group_customer_name": "Penhallow Materials Institute",
+        "revenue_usd": 36346.43,
+        "costed_revenue_usd": 36346.43,
+        "cost_usd": 19491.74
+      },
+      {
+        "unit": "RIDGEBACK",
+        "group_customer_id": "RIDGEBACK:0001998",
+        "group_customer_name": "Pinewell Environmental Labs",
+        "revenue_usd": 22877.5,
+        "costed_revenue_usd": 22877.5,
+        "cost_usd": 11241.78
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ALDB026",
+        "group_customer_name": "Aldbrook Environmental Labs Ltd",
+        "revenue_usd": 50501.38,
+        "costed_revenue_usd": 50501.38,
+        "cost_usd": 22803.02
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ALDB070",
+        "group_customer_name": "Aldbrook Materials Institute plc",
+        "revenue_usd": 56095.62,
+        "costed_revenue_usd": 50728.77,
+        "cost_usd": 25383.23
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ALDB077",
+        "group_customer_name": "Aldbrook Isotope Lab",
+        "revenue_usd": 99349.97,
+        "costed_revenue_usd": 86086.07,
+        "cost_usd": 43441.69
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ASHC063",
+        "group_customer_name": "Ashcombe Metallurgical Labs plc",
+        "revenue_usd": 35444.14,
+        "costed_revenue_usd": 35444.14,
+        "cost_usd": 15838.45
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:BEXM045",
+        "group_customer_name": "Bexmoor Materials Institute Ltd",
+        "revenue_usd": 85916.2,
+        "costed_revenue_usd": 70898.05,
+        "cost_usd": 48156.52
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:BEXM049",
+        "group_customer_name": "Bexmoor University",
+        "revenue_usd": 42723.68,
+        "costed_revenue_usd": 31741.8,
+        "cost_usd": 22471.45
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:BEXM079",
+        "group_customer_name": "Bexmoor Isotope Lab plc",
+        "revenue_usd": 22883.45,
+        "costed_revenue_usd": 21909.61,
+        "cost_usd": 13538.59
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:BRIA034",
+        "group_customer_name": "Briarfield Food Testing Limited",
+        "revenue_usd": 61493.64,
+        "costed_revenue_usd": 58300.45,
+        "cost_usd": 32205.73
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:BRIA054",
+        "group_customer_name": "Briarfield Research Institute Ltd",
+        "revenue_usd": 128609.76,
+        "costed_revenue_usd": 113684.36,
+        "cost_usd": 62731.03
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:CARR014",
+        "group_customer_name": "Carrow Soil & Water Labs Limited",
+        "revenue_usd": 41566.72,
+        "costed_revenue_usd": 35924.68,
+        "cost_usd": 17443.37
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:CARR048",
+        "group_customer_name": "Carrow Agri-Science Ltd",
+        "revenue_usd": 20362.2,
+        "costed_revenue_usd": 20362.2,
+        "cost_usd": 12120.67
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:DRIF053",
+        "group_customer_name": "Driftwood Analytical Services Limited",
+        "revenue_usd": 53211.08,
+        "costed_revenue_usd": 49927.37,
+        "cost_usd": 26583.28
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:DUNM011",
+        "group_customer_name": "Dunmere Food Testing Limited",
+        "revenue_usd": 58768.51,
+        "costed_revenue_usd": 54863.34,
+        "cost_usd": 30137.47
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:DUNM076",
+        "group_customer_name": "Dunmere Diagnostics Limited",
+        "revenue_usd": 32044.9,
+        "costed_revenue_usd": 32044.9,
+        "cost_usd": 17608.73
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:DUNM083",
+        "group_customer_name": "Dunmere Soil & Water Labs Limited",
+        "revenue_usd": 63041.13,
+        "costed_revenue_usd": 56335.2,
+        "cost_usd": 35250.42
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:EAST018",
+        "group_customer_name": "Eastlake Geoscience Ltd",
+        "revenue_usd": 104851.2,
+        "costed_revenue_usd": 89004.08,
+        "cost_usd": 50958.88
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:EAST028",
+        "group_customer_name": "Eastlake Food Testing plc",
+        "revenue_usd": 99002.52,
+        "costed_revenue_usd": 83581.72,
+        "cost_usd": 49370.15
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ELST038",
+        "group_customer_name": "Elstow Biosciences plc",
+        "revenue_usd": 303605.2,
+        "costed_revenue_usd": 268537.06,
+        "cost_usd": 151818.48
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:FENW040",
+        "group_customer_name": "Fenwick Metallurgical Labs Ltd",
+        "revenue_usd": 49554.38,
+        "costed_revenue_usd": 45545.36,
+        "cost_usd": 25790.27
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:FENW059",
+        "group_customer_name": "Fenwick Agri-Science Ltd",
+        "revenue_usd": 218021.61,
+        "costed_revenue_usd": 204334.65,
+        "cost_usd": 110335.46
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:FOXH015",
+        "group_customer_name": "Foxhollow Biosciences",
+        "revenue_usd": 75558.41,
+        "costed_revenue_usd": 66270.31,
+        "cost_usd": 37933.97
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:FOXH067",
+        "group_customer_name": "Foxhollow Mining Assay Ltd",
+        "revenue_usd": 103075.0,
+        "costed_revenue_usd": 92460.19,
+        "cost_usd": 51257.24
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GARR016",
+        "group_customer_name": "Garrion Food Testing Ltd",
+        "revenue_usd": 57644.84,
+        "costed_revenue_usd": 57644.84,
+        "cost_usd": 36649.11
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GARR051",
+        "group_customer_name": "Garrion Agri-Science plc",
+        "revenue_usd": 71894.45,
+        "costed_revenue_usd": 58549.3,
+        "cost_usd": 24253.95
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GARR052",
+        "group_customer_name": "Garrion Analytical Services",
+        "revenue_usd": 16010.6,
+        "costed_revenue_usd": 16010.6,
+        "cost_usd": 5390.42
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GARR081",
+        "group_customer_name": "Garrion Diagnostics Limited",
+        "revenue_usd": 19540.17,
+        "costed_revenue_usd": 16210.22,
+        "cost_usd": 6704.26
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GREY020",
+        "group_customer_name": "Greystone Agri-Science",
+        "revenue_usd": 117918.07,
+        "costed_revenue_usd": 94873.22,
+        "cost_usd": 54254.74
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GREY044",
+        "group_customer_name": "Greystone Geoscience plc",
+        "revenue_usd": 33691.12,
+        "costed_revenue_usd": 22859.59,
+        "cost_usd": 11164.08
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GREY074",
+        "group_customer_name": "Greystone Food Testing Limited",
+        "revenue_usd": 46339.55,
+        "costed_revenue_usd": 43870.9,
+        "cost_usd": 26144.1
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:GREY084",
+        "group_customer_name": "Greystone Analytical Services",
+        "revenue_usd": 89839.86,
+        "costed_revenue_usd": 89197.8,
+        "cost_usd": 45098.02
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:HARL001",
+        "group_customer_name": "Harlow Food Testing Ltd",
+        "revenue_usd": 160866.61,
+        "costed_revenue_usd": 144494.15,
+        "cost_usd": 79463.33
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:HARL041",
+        "group_customer_name": "Harlow Materials Institute Limited",
+        "revenue_usd": 22551.8,
+        "costed_revenue_usd": 22551.8,
+        "cost_usd": 11339.53
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:HARL058",
+        "group_customer_name": "Harlow Geoscience",
+        "revenue_usd": 61428.77,
+        "costed_revenue_usd": 55525.62,
+        "cost_usd": 28812.96
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:HIGH004",
+        "group_customer_name": "Highmoor Agri-Science",
+        "revenue_usd": 48587.36,
+        "costed_revenue_usd": 48587.36,
+        "cost_usd": 26648.98
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:HIGH082",
+        "group_customer_name": "Highmoor Diagnostics Ltd",
+        "revenue_usd": 43487.13,
+        "costed_revenue_usd": 43487.13,
+        "cost_usd": 25060.54
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:HOLL021",
+        "group_customer_name": "Hollin Biosciences Ltd",
+        "revenue_usd": 28940.28,
+        "costed_revenue_usd": 26168.39,
+        "cost_usd": 16538.26
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:HOLL024",
+        "group_customer_name": "Hollin Petrochem Testing plc",
+        "revenue_usd": 64934.09,
+        "costed_revenue_usd": 59015.89,
+        "cost_usd": 32991.36
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:IVEL022",
+        "group_customer_name": "Ivel Research Institute Limited",
+        "revenue_usd": 14769.8,
+        "costed_revenue_usd": 14769.8,
+        "cost_usd": 9125.52
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:JUNI007",
+        "group_customer_name": "Juniper University Limited",
+        "revenue_usd": 461932.97,
+        "costed_revenue_usd": 392909.12,
+        "cost_usd": 205283.03
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:JUNI008",
+        "group_customer_name": "Juniper Diagnostics Limited",
+        "revenue_usd": 110643.55,
+        "costed_revenue_usd": 99947.15,
+        "cost_usd": 59993.59
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:JUNI019",
+        "group_customer_name": "Juniper Geoscience plc",
+        "revenue_usd": 65011.89,
+        "costed_revenue_usd": 55259.23,
+        "cost_usd": 34867.99
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:KEST012",
+        "group_customer_name": "Kestrel Food Testing Ltd",
+        "revenue_usd": 135219.69,
+        "costed_revenue_usd": 117308.81,
+        "cost_usd": 61440.83
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:KEST037",
+        "group_customer_name": "Kestrel Mining Assay Limited",
+        "revenue_usd": 59173.42,
+        "costed_revenue_usd": 53655.89,
+        "cost_usd": 34256.72
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:KEST066",
+        "group_customer_name": "Kestrel Isotope Lab Limited",
+        "revenue_usd": 90165.5,
+        "costed_revenue_usd": 79217.62,
+        "cost_usd": 48184.31
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:LARK005",
+        "group_customer_name": "Larkfield Research Institute plc",
+        "revenue_usd": 40449.0,
+        "costed_revenue_usd": 38498.35,
+        "cost_usd": 23201.38
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:LARK031",
+        "group_customer_name": "Larkfield Environmental Labs Ltd",
+        "revenue_usd": 82866.28,
+        "costed_revenue_usd": 80147.13,
+        "cost_usd": 44559.7
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:LIND032",
+        "group_customer_name": "Lindow Metallurgical Labs",
+        "revenue_usd": 17992.89,
+        "costed_revenue_usd": 16488.86,
+        "cost_usd": 8051.27
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:LIND085",
+        "group_customer_name": "Lindow Agri-Science",
+        "revenue_usd": 59498.85,
+        "costed_revenue_usd": 52842.77,
+        "cost_usd": 28454.81
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:MARL033",
+        "group_customer_name": "Marlowe Soil & Water Labs Ltd",
+        "revenue_usd": 86448.1,
+        "costed_revenue_usd": 77506.64,
+        "cost_usd": 42817.56
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:MARL064",
+        "group_customer_name": "Marlowe Environmental Labs Limited",
+        "revenue_usd": 20923.52,
+        "costed_revenue_usd": 13134.92,
+        "cost_usd": 5362.5
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:MARL065",
+        "group_customer_name": "Marlowe Petrochem Testing",
+        "revenue_usd": 48255.64,
+        "costed_revenue_usd": 42082.34,
+        "cost_usd": 29813.28
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:MOSS030",
+        "group_customer_name": "Mossgiel Geoscience Limited",
+        "revenue_usd": 104119.72,
+        "costed_revenue_usd": 99101.85,
+        "cost_usd": 58357.7
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:MOSS057",
+        "group_customer_name": "Mossgiel Isotope Lab plc",
+        "revenue_usd": 91444.14,
+        "costed_revenue_usd": 83760.64,
+        "cost_usd": 51729.82
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:NETT009",
+        "group_customer_name": "Nettleby Biosciences Limited",
+        "revenue_usd": 122863.78,
+        "costed_revenue_usd": 104810.69,
+        "cost_usd": 64100.9
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:NETT068",
+        "group_customer_name": "Nettleby Isotope Lab Ltd",
+        "revenue_usd": 324635.27,
+        "costed_revenue_usd": 297194.01,
+        "cost_usd": 166024.83
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:NORT046",
+        "group_customer_name": "Northmere Food Testing Ltd",
+        "revenue_usd": 46093.16,
+        "costed_revenue_usd": 44517.74,
+        "cost_usd": 23844.82
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:NORT055",
+        "group_customer_name": "Northmere Metallurgical Labs Limited",
+        "revenue_usd": 126342.63,
+        "costed_revenue_usd": 118120.07,
+        "cost_usd": 58939.23
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:NORT069",
+        "group_customer_name": "Northmere Mining Assay",
+        "revenue_usd": 68525.84,
+        "costed_revenue_usd": 63460.88,
+        "cost_usd": 35855.21
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:PENH042",
+        "group_customer_name": "Penhallow Petrochem Testing plc",
+        "revenue_usd": 97903.26,
+        "costed_revenue_usd": 93505.03,
+        "cost_usd": 54261.65
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:PENH080",
+        "group_customer_name": "Penhallow Research Institute plc",
+        "revenue_usd": 89909.49,
+        "costed_revenue_usd": 85592.19,
+        "cost_usd": 46466.76
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:PINE078",
+        "group_customer_name": "Pinewell Mining Assay plc",
+        "revenue_usd": 603.73,
+        "costed_revenue_usd": 603.73,
+        "cost_usd": 226.3
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ROOK036",
+        "group_customer_name": "Rookhope Food Testing Ltd",
+        "revenue_usd": 633876.6,
+        "costed_revenue_usd": 571777.65,
+        "cost_usd": 304320.23
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ROOK061",
+        "group_customer_name": "Rookhope Petrochem Testing Limited",
+        "revenue_usd": 51081.64,
+        "costed_revenue_usd": 51081.64,
+        "cost_usd": 28152.78
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:SELW017",
+        "group_customer_name": "Selwick Soil & Water Labs",
+        "revenue_usd": 53486.55,
+        "costed_revenue_usd": 48783.28,
+        "cost_usd": 24295.09
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:SELW050",
+        "group_customer_name": "Selwick Environmental Labs Limited",
+        "revenue_usd": 91155.42,
+        "costed_revenue_usd": 86319.05,
+        "cost_usd": 49882.39
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:TIDE056",
+        "group_customer_name": "Tideway Diagnostics",
+        "revenue_usd": 40893.07,
+        "costed_revenue_usd": 30329.43,
+        "cost_usd": 18406.44
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:TOLL010",
+        "group_customer_name": "Tolland University Dept of Chemistry",
+        "revenue_usd": 35658.99,
+        "costed_revenue_usd": 25644.84,
+        "cost_usd": 15607.01
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ULVE003",
+        "group_customer_name": "Ulverdale Food Testing Limited",
+        "revenue_usd": 455992.7,
+        "costed_revenue_usd": 406593.12,
+        "cost_usd": 238121.32
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ULVE025",
+        "group_customer_name": "Ulverdale Research Institute",
+        "revenue_usd": 21628.15,
+        "costed_revenue_usd": 21628.15,
+        "cost_usd": 11369.83
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ULVE072",
+        "group_customer_name": "Ulverdale University Ltd",
+        "revenue_usd": 58380.52,
+        "costed_revenue_usd": 55531.7,
+        "cost_usd": 41180.05
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:VANT013",
+        "group_customer_name": "Vantry Research Institute plc",
+        "revenue_usd": 35509.24,
+        "costed_revenue_usd": 28758.92,
+        "cost_usd": 15078.76
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:VANT060",
+        "group_customer_name": "Vantry Geoscience Ltd",
+        "revenue_usd": 90047.62,
+        "costed_revenue_usd": 90047.62,
+        "cost_usd": 56796.9
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:WYND062",
+        "group_customer_name": "Wyndham Diagnostics",
+        "revenue_usd": 53625.35,
+        "costed_revenue_usd": 42351.1,
+        "cost_usd": 24773.51
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:WYND071",
+        "group_customer_name": "Wyndham Food Testing Limited",
+        "revenue_usd": 63798.03,
+        "costed_revenue_usd": 53872.44,
+        "cost_usd": 31109.79
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:WYND075",
+        "group_customer_name": "Wyndham Analytical Services plc",
+        "revenue_usd": 18030.85,
+        "costed_revenue_usd": 18030.85,
+        "cost_usd": 11643.62
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:YARR006",
+        "group_customer_name": "Yarrow Materials Institute plc",
+        "revenue_usd": 99132.42,
+        "costed_revenue_usd": 99132.42,
+        "cost_usd": 52766.5
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:YARR043",
+        "group_customer_name": "Yarrow Agri-Science Ltd",
+        "revenue_usd": 31156.75,
+        "costed_revenue_usd": 26082.01,
+        "cost_usd": 15475.06
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:YARR047",
+        "group_customer_name": "Yarrow Analytical Services Ltd",
+        "revenue_usd": 82682.02,
+        "costed_revenue_usd": 73546.4,
+        "cost_usd": 41364.56
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ZENN002",
+        "group_customer_name": "Zennor Petrochem Testing plc",
+        "revenue_usd": 21956.01,
+        "costed_revenue_usd": 19295.73,
+        "cost_usd": 8603.3
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ZENN039",
+        "group_customer_name": "Zennor Analytical Services Limited",
+        "revenue_usd": 88036.79,
+        "costed_revenue_usd": 76721.44,
+        "cost_usd": 44484.26
+      },
+      {
+        "unit": "WEXCOMBE",
+        "group_customer_id": "WEXCOMBE:ZENN073",
+        "group_customer_name": "Zennor Geoscience",
+        "revenue_usd": 29418.89,
+        "costed_revenue_usd": 29418.89,
+        "cost_usd": 17086.26
+      }
+    ]
+  }
 }

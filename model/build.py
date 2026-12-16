@@ -60,12 +60,32 @@ if not any_test_failed:
                round(revenue_usd, 2) - round(costed_revenue_usd, 2)     as ns_revenue_usd,
                fx_unconfirmed
         from mart.agg_sales_monthly order by month, unit""")
-    json_rows = [
-        {column: float(value) if column.endswith("_usd") else value for column, value in zip(monthly.columns, row)}
-        for row in monthly.fetchall()
-    ]
-    JSON_PATH.write_text(json.dumps({"data_loaded_at": data_loaded_at, "currency": "USD", "rows": json_rows}, indent=2) + "\n")
-    print(f"\nexport {JSON_PATH.relative_to(REPO_ROOT)}: {len(json_rows)} rows, data_loaded_at {data_loaded_at}")
+    # Customer table on the page: latest year to date, one row per unit + group customer, additive amounts only.
+    # Same rules as Q2 in answers.sql: intercompany out, NS lines out of the margin (A1, A5, A6).
+    [(year_from, year_to)] = db.sql("select left(max(month), 4) || '-01', max(month) from mart.fct_sales_line").fetchall()
+    customers = db.sql(f"""
+        select sale.unit, customer.group_customer_id, customer.group_customer_name,
+               round(sum(sale.net_usd), 2)                                        as revenue_usd,
+               round(coalesce(sum(sale.net_usd) filter (sale.has_cost), 0), 2)    as costed_revenue_usd,
+               round(coalesce(sum(sale.cost_usd), 0), 2)                          as cost_usd
+        from mart.fct_sales_line sale
+        join mart.dim_customer customer using (unit, customer_key)
+        where not sale.is_intercompany and sale.month between '{year_from}' and '{year_to}'
+        group by all order by customer.group_customer_id, sale.unit""")
+
+    def json_rows(result):
+        return [
+            {column: float(value) if column.endswith("_usd") else value for column, value in zip(result.columns, row)}
+            for row in result.fetchall()
+        ]
+
+    monthly_rows, customer_rows = json_rows(monthly), json_rows(customers)
+    JSON_PATH.write_text(json.dumps({
+        "data_loaded_at": data_loaded_at, "currency": "USD", "rows": monthly_rows,
+        "customers": {"from": year_from, "to": year_to, "rows": customer_rows},
+    }, indent=2) + "\n")
+    print(f"\nexport {JSON_PATH.relative_to(REPO_ROOT)}: {len(monthly_rows)} monthly rows, "
+          f"{len(customer_rows)} customer rows ({year_from} to {year_to}), data_loaded_at {data_loaded_at}")
 
 db.close()
 sys.exit(1 if any_test_failed else 0)

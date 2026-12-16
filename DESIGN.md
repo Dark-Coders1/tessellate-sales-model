@@ -72,7 +72,7 @@ We did not ask the following:
 | **Three layers** as schemas: `raw` → `stg` → `mart` | The brief asks for raw, cleaned and dimensional layers. |
 | **Rebuild everything on each run.** Delete and create `build/tessellate.duckdb`. | The brief says: "running it twice should give the same result". A full rebuild is the simplest way to get this. |
 | **One command**: `uv run model/build.py` builds, tests and exports. It stops with an error if a test fails. | The brief asks for one command from a clean checkout. |
-| **Static JSON** at `web/public/data/sales_monthly.json`. No API. | The page needs only monthly totals. A server is not necessary. |
+| **Static JSON** at `web/public/data/sales_monthly.json`. No API. | The page needs only monthly totals and one customer list. A server is not necessary. |
 | **No new npm packages.** Use chart.js and vitest, which are already installed. | Fewer dependencies. |
 | `data_loaded_at` = the latest `_fivetran_synced` in the data, not the time of the run. | The run time would make each run different. |
 
@@ -109,7 +109,13 @@ The file holds only values that you can add together, all in USD, for outside cu
 ```
 data_loaded_at, currency: "USD",
 rows[]: month, unit, revenue_usd, costed_revenue_usd, cost_usd, ns_revenue_usd, fx_unconfirmed
+customers: from, to (YYYY-MM, latest year to date),
+  rows[]: unit, group_customer_id, group_customer_name, revenue_usd, costed_revenue_usd, cost_usd
 ```
+
+The customer rows are one per company + group customer, so the company switch works. The page adds a
+group customer's rows together before it ranks them, so the merged customers (A6) count once. The rules are
+the same as Q2 in `answers.sql`, so the Group top five on the page equals ANSWERS.md.
 
 The page adds the values first and then divides:
 `margin % = (costed_revenue − cost) ÷ costed_revenue`.
