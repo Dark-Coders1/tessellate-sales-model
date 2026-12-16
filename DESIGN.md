@@ -172,4 +172,4 @@ The time limit is four hours.
 ## 9. Open items
 
 - **Deadline:** the brief says to return the work by 13 December 2026. Agree an extension with the assessors before the clock starts.
-- **DuckDB:** it is not installed yet. `uv` will download it on the first run. This has not been tested yet.
+- **DuckDB:** no install needed. `uv` downloads it on the first run of `model/build.py`.

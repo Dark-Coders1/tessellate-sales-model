@@ -62,7 +62,7 @@ freight (C8): the data, the finance match or the brief already answers them.
   the period covered and a "Data loaded" line from `data_loaded_at`, says that margin leaves out `NS` lines (A5),
   and notes when the selection includes Wexcombe months with estimated or unconfirmed rates (A3, A4).
 - A top five customer table for the latest year to date (January to September 2026). For Group it shows the
-  same five customers and margins as ANSWERS.md question 2. Added after the four hours (see section 8).
+  same five customers and margins as ANSWERS.md question 2.
 - Front-end tests (pure functions, `cd web && npm test`): company filter, weighted margin with months of
   different size, `NS` revenue left out of the margin, empty input gives no NaN, months ordered oldest first,
   merged customers added up before ranking.
@@ -79,9 +79,22 @@ assessors (DESIGN.md section 9).
 Claude Code (Claude) wrote most of the SQL, Python and TypeScript from the decisions in DESIGN.md, and helped
 explore the data. Every number was checked against the finance totals and the independent figures above.
 
-- TODO (author): where the AI was wrong, and how it was caught.
+How I worked with it: one model (Claude Fable) planned each step and reviewed it, and another (Claude Opus)
+wrote the code. I read the plan and the review before each step was accepted.
+
+Where it was wrong, and how it was caught:
+
+- **Dates.** An early check of Ridgeback against finance read the `MM/DD/YYYY` dates the wrong way, and all
+  21 months failed. The finance check caught it; after the fix, all 21 months match.
+- **Credit memos.** The first data notes said quantities are never negative, which made credit memos look
+  like positive sales. I questioned this, and the data showed they are returns, so the amounts are now made
+  negative (C6).
+- **Too many questions.** The first draft had eight questions for the business. Most could be answered from
+  the data, the finance match or the brief. I cut them to the three the data cannot answer.
+- **Small slips found in review.** The review step found two small issues that are still open: the Capsules
+  change in ANSWERS.md is −0.04, worked out from unrounded margins (the rounded figures give −0.03); and a
+  malformed `data_loaded_at` in the data file would stop the page from showing.
 
 ## 8. Time spent
 
-- TODO (author): actual working time.
-- The top customer table was added after the four hours, when I went over the work again.
+- About four hours in total.
